@@ -1,0 +1,2434 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Java Master Guide – GBU Syllabus</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Sora:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet" />
+    <style>
+        /* quick inline styles for new theory blocks (fallback) */
+        .theory-block {
+            background: #f8f9fb;
+            border-left: 4px solid #3b82f6;
+            padding: 1rem 1.2rem;
+            margin: 1.5rem 0;
+            border-radius: 8px;
+            font-family: 'Sora', sans-serif;
+            line-height: 1.6;
+        }
+
+        .theory-block h3 {
+            margin-top: 0;
+            font-weight: 700;
+            font-size: 1.15rem;
+            color: #1e293b;
+        }
+
+        .theory-block ul,
+        .theory-block ol {
+            padding-left: 1.5rem;
+            margin: 0.5rem 0;
+        }
+
+        .theory-block li {
+            margin-bottom: 0.35rem;
+        }
+
+        .compare-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.85rem;
+        }
+
+        .compare-table th {
+            background: #eef2ff;
+            padding: 0.6rem;
+            text-align: left;
+        }
+
+        .compare-table td {
+            padding: 0.6rem;
+            border-bottom: 1px solid #e2e8f0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <header class="topbar">
+        <div class="topbar-left">
+            <span class="logo-icon">☕</span>
+            <span class="logo-text">Java<span class="accent">Master</span></span>
+            <span class="badge">GBU Syllabus</span>
+        </div>
+        <div class="topbar-center">
+            <div class="search-box">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="searchInput" placeholder="Search topics, concepts, code..." />
+                <span class="search-clear" id="searchClear">✕</span>
+            </div>
+        </div>
+        <div class="topbar-right">
+            <span class="unit-counter" id="unitCounter">Unit 1 / 5</span>
+        </div>
+    </header>
+
+    <!-- Layout -->
+    <div class="layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-scroll">
+                <nav class="unit-nav">
+
+                    <div class="unit-group active" data-unit="1">
+                        <div class="unit-label">
+                            <span class="unit-dot u1"></span>
+                            Unit I
+                            <span class="unit-title-short">OOP & Java Basics</span>
+                            <span class="chevron">▾</span>
+                        </div>
+                        <ul class="topic-list">
+                            <li class="topic-item active" data-topic="oop-concepts">OOP Concepts</li>
+                            <li class="topic-item" data-topic="java-features">Java Features & JVM</li>
+                            <li class="topic-item" data-topic="data-types">Data Types & Variables</li>
+                            <li class="topic-item" data-topic="operators">Operators</li>
+                            <li class="topic-item" data-topic="type-casting">Type Casting</li>
+                        </ul>
+                    </div>
+
+                    <div class="unit-group" data-unit="2">
+                        <div class="unit-label">
+                            <span class="unit-dot u2"></span>
+                            Unit II
+                            <span class="unit-title-short">Classes & Control</span>
+                            <span class="chevron">▾</span>
+                        </div>
+                        <ul class="topic-list">
+                            <li class="topic-item" data-topic="control-statements">Control Statements</li>
+                            <li class="topic-item" data-topic="loops">Loops</li>
+                            <li class="topic-item" data-topic="classes-objects">Classes & Objects</li>
+                            <li class="topic-item" data-topic="constructors">Constructors</li>
+                            <li class="topic-item" data-topic="methods">Methods & Keywords</li>
+                        </ul>
+                    </div>
+
+                    <div class="unit-group" data-unit="3">
+                        <div class="unit-label">
+                            <span class="unit-dot u3"></span>
+                            Unit III
+                            <span class="unit-title-short">Inheritance & Arrays</span>
+                            <span class="chevron">▾</span>
+                        </div>
+                        <ul class="topic-list">
+                            <li class="topic-item" data-topic="inheritance">Inheritance</li>
+                            <li class="topic-item" data-topic="abstract">Abstract Class</li>
+                            <li class="topic-item" data-topic="interfaces">Interfaces</li>
+                            <li class="topic-item" data-topic="arrays">Arrays</li>
+                            <li class="topic-item" data-topic="arraylist">ArrayList</li>
+                        </ul>
+                    </div>
+
+                    <div class="unit-group" data-unit="4">
+                        <div class="unit-label">
+                            <span class="unit-dot u4"></span>
+                            Unit IV
+                            <span class="unit-title-short">Packages & Exceptions</span>
+                            <span class="chevron">▾</span>
+                        </div>
+                        <ul class="topic-list">
+                            <li class="topic-item" data-topic="packages">Packages</li>
+                            <li class="topic-item" data-topic="java-util">java.util & Math</li>
+                            <li class="topic-item" data-topic="exceptions">Exception Handling</li>
+                            <li class="topic-item" data-topic="exception-types">Exception Types</li>
+                        </ul>
+                    </div>
+
+                    <div class="unit-group" data-unit="5">
+                        <div class="unit-label">
+                            <span class="unit-dot u5"></span>
+                            Unit V
+                            <span class="unit-title-short">Strings, Threads & JDBC</span>
+                            <span class="chevron">▾</span>
+                        </div>
+                        <ul class="topic-list">
+                            <li class="topic-item" data-topic="strings">String Handling</li>
+                            <li class="topic-item" data-topic="stringbuffer">StringBuffer & StringBuilder</li>
+                            <li class="topic-item" data-topic="threads">Creating Threads</li>
+                            <li class="topic-item" data-topic="thread-lifecycle">Thread Lifecycle</li>
+                            <li class="topic-item" data-topic="thread-methods">Thread Methods & Priority</li>
+                            <li class="topic-item" data-topic="thread-comm">Thread Communication</li>
+                            <li class="topic-item" data-topic="jdbc">JDBC</li>
+                        </ul>
+                    </div>
+
+                </nav>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="content" id="mainContent">
+
+            <!-- Search Results Panel -->
+            <div id="searchResults" class="search-results hidden"></div>
+
+            <!-- ===================== UNIT I ===================== -->
+
+            <!-- OOP Concepts -->
+            <section class="topic-section" id="oop-concepts">
+                <div class="section-header">
+                    <span class="unit-tag u1-tag">Unit I</span>
+                    <h1>OOP Concepts</h1>
+                    <p class="subtitle">The 4 pillars that make Java powerful</p>
+                </div>
+
+                <div class="theory-block">
+                    <h3>📘 Theory: Object-Oriented Programming (OOP)</h3>
+                    <p>OOP is a programming paradigm that organizes software around <strong>objects</strong> rather than
+                        functions. An object contains both <strong>state (fields/variables)</strong> and
+                        <strong>behavior (methods)</strong>. The main goals are code reusability, modularity, and easier
+                        maintenance.
+                    </p>
+                    <ul>
+                        <li><strong>Encapsulation</strong> – Bundling data and methods; hiding internal details using
+                            access modifiers (private/public).</li>
+                        <li><strong>Abstraction</strong> – Showing only essential features, hiding implementation
+                            complexity (abstract classes / interfaces).</li>
+                        <li><strong>Inheritance</strong> – Creating a new class from an existing one; promotes
+                            reusability and establish IS-A relationship.</li>
+                        <li><strong>Polymorphism</strong> – “Many forms”; one interface can be used for different
+                            actions (method overloading & overriding).</li>
+                    </ul>
+                    <p>Java is a pure OOP language (except for primitive types) because everything (except primitives)
+                        is an object.</p>
+                </div>
+
+                <div class="concept-grid">
+                    <div class="concept-card card-blue">
+                        <div class="concept-icon">🔒</div>
+                        <h3>Encapsulation</h3>
+                        <p>Wrapping data (variables) and methods inside a class, and hiding internal details from
+                            outside using access modifiers (private/public).</p>
+                        <div class="keyword-chip">Data Hiding</div>
+                    </div>
+                    <div class="concept-card card-green">
+                        <div class="concept-icon">🎭</div>
+                        <h3>Abstraction</h3>
+                        <p>Showing only essential features and hiding the implementation details. Achieved via abstract
+                            classes and interfaces.</p>
+                        <div class="keyword-chip">Hide Complexity</div>
+                    </div>
+                    <div class="concept-card card-orange">
+                        <div class="concept-icon">🧬</div>
+                        <h3>Inheritance</h3>
+                        <p>A child class acquires properties and behaviors of a parent class using the
+                            <code>extends</code> keyword.
+                        </p>
+                        <div class="keyword-chip">Code Reuse</div>
+                    </div>
+                    <div class="concept-card card-pink">
+                        <div class="concept-icon">🎯</div>
+                        <h3>Polymorphism</h3>
+                        <p>One method, many forms. Same method name behaves differently based on context
+                            (overloading/overriding).</p>
+                        <div class="keyword-chip">Many Forms</div>
+                    </div>
+                </div>
+
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">OOP_Demo.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-comment">// ENCAPSULATION — private data + public getter/setter</span>
+<span class="c-keyword">class</span> <span class="c-class">Student</span> {
+    <span class="c-keyword">private</span> <span class="c-type">String</span> name;   <span class="c-comment">// hidden from outside</span>
+    <span class="c-keyword">private</span> <span class="c-type">int</span>    age;
+
+    <span class="c-keyword">public</span> <span class="c-type">void</span> <span class="c-method">setName</span>(<span class="c-type">String</span> n) { name = n; }
+    <span class="c-keyword">public</span> <span class="c-type">String</span> <span class="c-method">getName</span>()    { <span class="c-keyword">return</span> name; }
+
+    <span class="c-comment">// ABSTRACTION — just call the method, don't worry how</span>
+    <span class="c-keyword">public</span> <span class="c-type">void</span> <span class="c-method">study</span>() {
+        System.out.<span class="c-method">println</span>(name + <span class="c-string">" is studying..."</span>);
+    }
+}
+
+<span class="c-comment">// INHERITANCE — BScStudent gets all Student properties</span>
+<span class="c-keyword">class</span> <span class="c-class">BScStudent</span> <span class="c-keyword">extends</span> <span class="c-class">Student</span> {
+    <span class="c-keyword">private</span> <span class="c-type">String</span> branch;
+
+    <span class="c-keyword">public</span> <span class="c-type">void</span> <span class="c-method">setBranch</span>(<span class="c-type">String</span> b) { branch = b; }
+
+    <span class="c-comment">// POLYMORPHISM — method overriding</span>
+    <span class="c-keyword">public</span> <span class="c-type">void</span> <span class="c-method">study</span>() {
+        System.out.<span class="c-method">println</span>(<span class="c-method">getName</span>() + <span class="c-string">" is studying "</span> + branch);
+    }
+}
+
+<span class="c-keyword">public class</span> <span class="c-class">Main</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+        <span class="c-class">BScStudent</span> s = <span class="c-keyword">new</span> <span class="c-class">BScStudent</span>();
+        s.<span class="c-method">setName</span>(<span class="c-string">"Abhishek"</span>);
+        s.<span class="c-method">setBranch</span>(<span class="c-string">"Computer Science"</span>);
+        s.<span class="c-method">study</span>();   <span class="c-comment">// Abhishek is studying Computer Science</span>
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- Java Features & JVM -->
+            <section class="topic-section hidden" id="java-features">
+                <div class="section-header">
+                    <span class="unit-tag u1-tag">Unit I</span>
+                    <h1>Java Features & JVM</h1>
+                    <p class="subtitle">What makes Java special</p>
+                </div>
+
+                <div class="theory-block">
+                    <h3>📘 Java Features & Architecture</h3>
+                    <p>Java is both a programming language and a platform. It follows the principle <strong>"Write Once,
+                            Run Anywhere"</strong> (WORA). Key components:</p>
+                    <ul>
+                        <li><strong>JDK (Java Development Kit)</strong> – Includes compiler (javac), JRE, debuggers,
+                            tools.</li>
+                        <li><strong>JRE (Java Runtime Environment)</strong> – Provides libraries, JVM, and other
+                            components to run Java programs.</li>
+                        <li><strong>JVM (Java Virtual Machine)</strong> – Executes bytecode; handles memory management,
+                            garbage collection, security.</li>
+                    </ul>
+                    <p>Compilation: <code>.java</code> → <code>javac</code> → <code>.class</code> (bytecode). JVM
+                        interprets or JIT-compiles bytecode to native machine code.</p>
+                    <p><strong>Salient features:</strong> Simple, Object-Oriented, Platform Independent, Secure, Robust,
+                        Architecture-Neutral, Portable, High-Performance (JIT), Multithreaded, Dynamic.</p>
+                </div>
+
+                <div class="info-flow">
+                    <div class="flow-step">
+                        <div class="flow-num">1</div>
+                        <div class="flow-content">
+                            <h4>Write Code</h4>
+                            <code>Hello.java</code>
+                        </div>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <div class="flow-num">2</div>
+                        <div class="flow-content">
+                            <h4>Compile</h4>
+                            <code>javac Hello.java</code>
+                        </div>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <div class="flow-num">3</div>
+                        <div class="flow-content">
+                            <h4>Bytecode</h4>
+                            <code>Hello.class</code>
+                        </div>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <div class="flow-num">4</div>
+                        <div class="flow-content">
+                            <h4>JVM runs it</h4>
+                            <code>java Hello</code>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-pill">☕ Platform Independent</div>
+                    <div class="feature-pill">🔒 Secure</div>
+                    <div class="feature-pill">💡 JIT Compiler</div>
+                    <div class="feature-pill">🗑️ Garbage Collection</div>
+                    <div class="feature-pill">🧵 Multithreaded</div>
+                    <div class="feature-pill">📦 Object-Oriented</div>
+                </div>
+
+                <div class="tip-box">
+                    <span class="tip-label">🧠 Key Concept</span>
+                    <p><strong>JVM (Java Virtual Machine)</strong> — converts bytecode to machine code at runtime.<br>
+                        <strong>JIT (Just-In-Time) Compiler</strong> — part of JVM that compiles frequently used code to
+                        native machine code for speed.<br>
+                        <strong>Bytecode</strong> — platform-neutral intermediate code (.class file). Write once, run
+                        anywhere!
+                    </p>
+                </div>
+
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">HelloWorld.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-comment">// Java Program Structure</span>
+<span class="c-keyword">public class</span> <span class="c-class">HelloWorld</span> {            <span class="c-comment">// class name = filename</span>
+
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {  <span class="c-comment">// entry point</span>
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Hello, GBU!"</span>);   <span class="c-comment">// print statement</span>
+    }
+}
+
+<span class="c-comment">/*
+  public   → accessible from anywhere
+  static   → no object needed to call main
+  void     → returns nothing
+  main     → JVM looks for this method to start
+  String[] args → command line arguments
+*/</span></code></pre>
+                </div>
+            </section>
+
+            <!-- Data Types & Variables -->
+            <section class="topic-section hidden" id="data-types">
+                <div class="section-header">
+                    <span class="unit-tag u1-tag">Unit I</span>
+                    <h1>Data Types & Variables</h1>
+                    <p class="subtitle">The building blocks of every Java program</p>
+                </div>
+
+                <div class="theory-block">
+                    <h3>📘 Data Types & Variables</h3>
+                    <p>Java is a <strong>statically-typed</strong> language: every variable must be declared with a type
+                        before use.</p>
+                    <ul>
+                        <li><strong>Primitive types</strong> – hold simple values (int, double, char, boolean, etc.).
+                            Stored in stack memory.</li>
+                        <li><strong>Reference types</strong> – point to objects (String, arrays, user-defined classes).
+                            Stored in heap.</li>
+                    </ul>
+                    <p><strong>Default values:</strong> numeric types = 0, boolean = false, char = '\u0000', reference =
+                        null. Local variables must be initialized before use (no default).</p>
+                    <p>Variables are containers for data; they have a name, type, and value. Naming rules: start with
+                        letter/$/_ , case sensitive, no keywords.</p>
+                </div>
+
+                <div class="table-wrapper">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Type</th>
+                                <th>Size</th>
+                                <th>Range / Value</th>
+                                <th>Example</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><code>byte</code></td>
+                                <td>1 byte</td>
+                                <td>-128 to 127</td>
+                                <td><code>byte b = 10;</code></td>
+                            </tr>
+                            <tr>
+                                <td><code>short</code></td>
+                                <td>2 bytes</td>
+                                <td>-32768 to 32767</td>
+                                <td><code>short s = 200;</code></td>
+                            </tr>
+                            <tr>
+                                <td><code>int</code></td>
+                                <td>4 bytes</td>
+                                <td>~ ±2 billion</td>
+                                <td><code>int age = 21;</code></td>
+                            </tr>
+                            <tr>
+                                <td><code>long</code></td>
+                                <td>8 bytes</td>
+                                <td>very large</td>
+                                <td><code>long l = 99999L;</code></td>
+                            </tr>
+                            <tr>
+                                <td><code>float</code></td>
+                                <td>4 bytes</td>
+                                <td>decimal (6-7 digits)</td>
+                                <td><code>float f = 3.14f;</code></td>
+                            </tr>
+                            <tr>
+                                <td><code>double</code></td>
+                                <td>8 bytes</td>
+                                <td>decimal (15 digits)</td>
+                                <td><code>double d = 3.14159;</code></td>
+                            </tr>
+                            <tr>
+                                <td><code>char</code></td>
+                                <td>2 bytes</td>
+                                <td>single character</td>
+                                <td><code>char c = 'A';</code></td>
+                            </tr>
+                            <tr>
+                                <td><code>boolean</code></td>
+                                <td>1 bit</td>
+                                <td>true / false</td>
+                                <td><code>boolean ok = true;</code></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">DataTypes.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-keyword">public class</span> <span class="c-class">DataTypes</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+
+        <span class="c-comment">// Primitive Data Types</span>
+        <span class="c-type">int</span>     age    = <span class="c-num">21</span>;
+        <span class="c-type">double</span>  cgpa   = <span class="c-num">8.5</span>;
+        <span class="c-type">char</span>    grade  = <span class="c-string">'A'</span>;
+        <span class="c-type">boolean</span> passed = <span class="c-keyword">true</span>;
+        <span class="c-type">long</span>    roll   = <span class="c-num">2310001L</span>;
+
+        <span class="c-comment">// Non-primitive (Reference Type)</span>
+        <span class="c-type">String</span>  name   = <span class="c-string">"Abhishek Kumar"</span>;
+
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Name: "</span>  + name);
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Age: "</span>   + age);
+        System.out.<span class="c-method">println</span>(<span class="c-string">"CGPA: "</span>  + cgpa);
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Grade: "</span> + grade);
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Passed: "</span>+ passed);
+
+        <span class="c-comment">// Variable Scope</span>
+        {
+            <span class="c-type">int</span> localVar = <span class="c-num">100</span>;  <span class="c-comment">// only lives inside this block</span>
+            System.out.<span class="c-method">println</span>(localVar);
+        }
+        <span class="c-comment">// localVar is NOT accessible here → compile error</span>
+    }
+}</code></pre>
+                </div>
+
+                <div class="tip-box">
+                    <span class="tip-label">📝 Java Keywords (32 reserved words)</span>
+                    <div class="keyword-cloud">
+                        <span>abstract, </span><span>boolean, </span><span>break, </span><span>byte, </span><span>case,
+                        </span>
+                        <span>catch, </span><span>char, </span><span>class, </span><span>continue, </span><span>default,
+                        </span>
+                        <span>do, </span><span>double, </span><span>else, </span><span>extends, </span><span>final,
+                        </span>
+                        <span>finally, </span><span>float, </span><span>for, </span><span>if, </span><span>implements,
+                        </span>
+                        <span>import, </span><span>instanceof, </span><span>int, </span><span>interface,
+                        </span><span>long, </span>
+                        <span>new, </span><span>package, </span><span>private, </span><span>protected,
+                        </span><span>public, </span>
+                        <span>return, </span><span>short, </span><span>static, </span><span>super, </span><span>switch,
+                        </span>
+                        <span>this, </span><span>throw, </span><span>throws, </span><span>try, </span><span>void,
+                        </span><span>while</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Operators -->
+            <section class="topic-section hidden" id="operators">
+                <div class="section-header">
+                    <span class="unit-tag u1-tag">Unit I</span>
+                    <h1>Operators</h1>
+                    <p class="subtitle">Arithmetic, Relational, Logical, Assignment & more</p>
+                </div>
+
+                <div class="theory-block">
+                    <h3>📘 Operators in Java</h3>
+                    <p>Operators are symbols that perform operations on variables and values. Categories:</p>
+                    <ul>
+                        <li><strong>Arithmetic:</strong> +, -, *, /, %</li>
+                        <li><strong>Relational (comparison):</strong> ==, !=, >, <,>=, <= – return boolean.</li>
+                        <li><strong>Logical:</strong> && (AND), || (OR), ! (NOT) – used with boolean expressions.</li>
+                        <li><strong>Assignment:</strong> =, +=, -=, *=, /=, %= – combine operation with assignment.</li>
+                        <li><strong>Increment/Decrement:</strong> ++, -- : prefix (++a) increases before use; postfix
+                            (a++) increases after.</li>
+                        <li><strong>Ternary (conditional):</strong> condition ? valueIfTrue : valueIfFalse – short form
+                            of if-else.</li>
+                    </ul>
+                    <p>Operator precedence: unary > multiplicative > additive > relational > logical > assignment. Use
+                        parentheses to force order.</p>
+                </div>
+
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">Operators.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-keyword">public class</span> <span class="c-class">Operators</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+        <span class="c-type">int</span> a = <span class="c-num">10</span>, b = <span class="c-num">3</span>;
+
+        <span class="c-comment">// ── Arithmetic Operators ──────────────────────</span>
+        System.out.<span class="c-method">println</span>(a + b);   <span class="c-comment">// 13  Addition</span>
+        System.out.<span class="c-method">println</span>(a - b);   <span class="c-comment">// 7   Subtraction</span>
+        System.out.<span class="c-method">println</span>(a * b);   <span class="c-comment">// 30  Multiplication</span>
+        System.out.<span class="c-method">println</span>(a / b);   <span class="c-comment">// 3   Integer Division</span>
+        System.out.<span class="c-method">println</span>(a % b);   <span class="c-comment">// 1   Modulus (remainder)</span>
+
+        <span class="c-comment">// ── Relational (Comparison) Operators ─────────</span>
+        System.out.<span class="c-method">println</span>(a == b);  <span class="c-comment">// false</span>
+        System.out.<span class="c-method">println</span>(a != b);  <span class="c-comment">// true</span>
+        System.out.<span class="c-method">println</span>(a >  b);  <span class="c-comment">// true</span>
+        System.out.<span class="c-method">println</span>(a <  b);  <span class="c-comment">// false</span>
+        System.out.<span class="c-method">println</span>(a >= b);  <span class="c-comment">// true</span>
+
+        <span class="c-comment">// ── Logical Operators ─────────────────────────</span>
+        System.out.<span class="c-method">println</span>(a > <span class="c-num">5</span> && b < <span class="c-num">10</span>);  <span class="c-comment">// true  (AND)</span>
+        System.out.<span class="c-method">println</span>(a > <span class="c-num">5</span> || b > <span class="c-num">10</span>);  <span class="c-comment">// true  (OR)</span>
+        System.out.<span class="c-method">println</span>(!(a > <span class="c-num">5</span>));          <span class="c-comment">// false (NOT)</span>
+
+        <span class="c-comment">// ── Assignment Operators ──────────────────────</span>
+        a += <span class="c-num">5</span>;   <span class="c-comment">// a = a + 5  → 15</span>
+        a -= <span class="c-num">2</span>;   <span class="c-comment">// a = a - 2  → 13</span>
+        a *= <span class="c-num">2</span>;   <span class="c-comment">// a = a * 2  → 26</span>
+
+        <span class="c-comment">// ── Increment / Decrement ─────────────────────</span>
+        <span class="c-type">int</span> x = <span class="c-num">5</span>;
+        System.out.<span class="c-method">println</span>(x++);  <span class="c-comment">// 5  (post-increment: use then add)</span>
+        System.out.<span class="c-method">println</span>(++x);  <span class="c-comment">// 7  (pre-increment: add then use)</span>
+
+        <span class="c-comment">// ── Conditional (Ternary) Operator ────────────</span>
+        <span class="c-type">int</span> max = (a > b) ? a : b;  <span class="c-comment">// condition ? ifTrue : ifFalse</span>
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Max = "</span> + max);
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- Type Casting -->
+            <section class="topic-section hidden" id="type-casting">
+                <div class="section-header">
+                    <span class="unit-tag u1-tag">Unit I</span>
+                    <h1>Type Conversion & Casting</h1>
+                    <p class="subtitle">Converting one data type to another</p>
+                </div>
+
+                <div class="theory-block">
+                    <h3>📘 Type Casting (Type Conversion)</h3>
+                    <p>Converting a value from one type to another. Two kinds:</p>
+                    <ul>
+                        <li><strong>Widening (Implicit)</strong> – Automatically done when destination type is larger:
+                            byte → short → int → long → float → double. No data loss.</li>
+                        <li><strong>Narrowing (Explicit)</strong> – Must be done manually using a cast
+                            <code>(targetType)</code>. Possible loss of precision.
+                        </li>
+                    </ul>
+                    <p>Also, char can be converted to int (ASCII/Unicode value). String to numeric via wrapper classes
+                        like <code>Integer.parseInt()</code>.</p>
+                </div>
+
+                <div class="two-col">
+                    <div class="col-card">
+                        <h3>🔼 Widening (Implicit)</h3>
+                        <p>Small → Large. Automatic, no data loss.</p>
+                        <code>int → long → float → double</code>
+                    </div>
+                    <div class="col-card">
+                        <h3>🔽 Narrowing (Explicit)</h3>
+                        <p>Large → Small. Manual cast needed, may lose data.</p>
+                        <code>double → float → long → int</code>
+                    </div>
+                </div>
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">TypeCasting.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-keyword">public class</span> <span class="c-class">TypeCasting</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+
+        <span class="c-comment">// Widening — automatic (no cast needed)</span>
+        <span class="c-type">int</span>    i = <span class="c-num">100</span>;
+        <span class="c-type">long</span>   l = i;       <span class="c-comment">// int → long ✓</span>
+        <span class="c-type">double</span> d = l;       <span class="c-comment">// long → double ✓</span>
+        System.out.<span class="c-method">println</span>(d);  <span class="c-comment">// 100.0</span>
+
+        <span class="c-comment">// Narrowing — explicit (cast required)</span>
+        <span class="c-type">double</span> pi  = <span class="c-num">3.99</span>;
+        <span class="c-type">int</span>    cut = (<span class="c-type">int</span>) pi;  <span class="c-comment">// decimal part CUT (not rounded)</span>
+        System.out.<span class="c-method">println</span>(cut);   <span class="c-comment">// 3  (not 4!)</span>
+
+        <span class="c-comment">// char ↔ int</span>
+        <span class="c-type">char</span> ch  = <span class="c-string">'A'</span>;
+        <span class="c-type">int</span>  num = ch;            <span class="c-comment">// 65 (ASCII value)</span>
+        <span class="c-type">char</span> back = (<span class="c-type">char</span>)(num + <span class="c-num">1</span>); <span class="c-comment">// 'B'</span>
+        System.out.<span class="c-method">println</span>(num);  <span class="c-comment">// 65</span>
+        System.out.<span class="c-method">println</span>(back); <span class="c-comment">// B</span>
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- ===================== UNIT II ===================== -->
+
+            <!-- Control Statements -->
+            <section class="topic-section hidden" id="control-statements">
+                <div class="section-header">
+                    <span class="unit-tag u2-tag">Unit II</span>
+                    <h1>Control Statements</h1>
+                    <p class="subtitle">if, if-else, nested if, switch</p>
+                </div>
+                <div class="theory-block">
+                    <h3>📘 Decision Making Statements</h3>
+                    <p>Control the flow of execution based on conditions. Types:</p>
+                    <ul>
+                        <li><strong>if</strong> – executes block when condition true.</li>
+                        <li><strong>if-else</strong> – executes one block if true, another if false.</li>
+                        <li><strong>nested if / if-else-if ladder</strong> – multiple conditions checked sequentially.
+                        </li>
+                        <li><strong>switch</strong> – selects one of many code blocks based on value (int, char, String,
+                            enum). Uses <code>break</code> to exit; otherwise fall-through occurs.</li>
+                    </ul>
+                    <p>Curly braces <code>{ }</code> define a block; optional for a single statement but recommended.
+                    </p>
+                </div>
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">ControlStatements.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-keyword">public class</span> <span class="c-class">ControlStatements</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+        <span class="c-type">int</span> marks = <span class="c-num">75</span>;
+
+        <span class="c-comment">// Simple if</span>
+        <span class="c-keyword">if</span> (marks >= <span class="c-num">40</span>) {
+            System.out.<span class="c-method">println</span>(<span class="c-string">"Pass"</span>);
+        }
+
+        <span class="c-comment">// if-else</span>
+        <span class="c-keyword">if</span> (marks >= <span class="c-num">40</span>) {
+            System.out.<span class="c-method">println</span>(<span class="c-string">"Pass"</span>);
+        } <span class="c-keyword">else</span> {
+            System.out.<span class="c-method">println</span>(<span class="c-string">"Fail"</span>);
+        }
+
+        <span class="c-comment">// Nested if-else (Grade Calculator)</span>
+        <span class="c-keyword">if</span> (marks >= <span class="c-num">90</span>)      System.out.<span class="c-method">println</span>(<span class="c-string">"A+"</span>);
+        <span class="c-keyword">else if</span> (marks >= <span class="c-num">80</span>) System.out.<span class="c-method">println</span>(<span class="c-string">"A"</span>);
+        <span class="c-keyword">else if</span> (marks >= <span class="c-num">70</span>) System.out.<span class="c-method">println</span>(<span class="c-string">"B"</span>);
+        <span class="c-keyword">else if</span> (marks >= <span class="c-num">60</span>) System.out.<span class="c-method">println</span>(<span class="c-string">"C"</span>);
+        <span class="c-keyword">else</span>                   System.out.<span class="c-method">println</span>(<span class="c-string">"Fail"</span>);
+
+        <span class="c-comment">// Switch statement</span>
+        <span class="c-type">int</span> day = <span class="c-num">3</span>;
+        <span class="c-keyword">switch</span> (day) {
+            <span class="c-keyword">case</span> <span class="c-num">1</span>: System.out.<span class="c-method">println</span>(<span class="c-string">"Monday"</span>);    <span class="c-keyword">break</span>;
+            <span class="c-keyword">case</span> <span class="c-num">2</span>: System.out.<span class="c-method">println</span>(<span class="c-string">"Tuesday"</span>);   <span class="c-keyword">break</span>;
+            <span class="c-keyword">case</span> <span class="c-num">3</span>: System.out.<span class="c-method">println</span>(<span class="c-string">"Wednesday"</span>); <span class="c-keyword">break</span>;
+            <span class="c-keyword">default</span>: System.out.<span class="c-method">println</span>(<span class="c-string">"Other day"</span>);
+        }
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- Loops -->
+            <section class="topic-section hidden" id="loops">
+                <div class="section-header">
+                    <span class="unit-tag u2-tag">Unit II</span>
+                    <h1>Loops</h1>
+                    <p class="subtitle">while, do-while, for + break & continue</p>
+                </div>
+                <div class="theory-block">
+                    <h3>📘 Looping Statements</h3>
+                    <p>Loops repeat a block of code as long as a condition holds. Three types:</p>
+                    <ul>
+                        <li><strong>for</strong> – when number of iterations is known. Initialization, condition, update
+                            in one line.</li>
+                        <li><strong>while</strong> – condition checked before each iteration; may run zero times.</li>
+                        <li><strong>do-while</strong> – condition checked after the body; runs at least once.</li>
+                    </ul>
+                    <p><strong>Jump statements:</strong> <code>break</code> exits the loop; <code>continue</code> skips
+                        the rest of the current iteration and goes to the next.</p>
+                    <p>Enhanced for loop (for-each) is used to iterate arrays/collections:
+                        <code>for(type var : collection)</code>.
+                    </p>
+                </div>
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">Loops.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-keyword">public class</span> <span class="c-class">Loops</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+
+        <span class="c-comment">// FOR loop — when you know how many times</span>
+        <span class="c-keyword">for</span> (<span class="c-type">int</span> i = <span class="c-num">1</span>; i <= <span class="c-num">5</span>; i++) {
+            System.out.<span class="c-method">print</span>(i + <span class="c-string">" "</span>);  <span class="c-comment">// 1 2 3 4 5</span>
+        }
+
+        <span class="c-comment">// WHILE loop — when condition is checked first</span>
+        <span class="c-type">int</span> n = <span class="c-num">1</span>;
+        <span class="c-keyword">while</span> (n <= <span class="c-num">5</span>) {
+            System.out.<span class="c-method">print</span>(n + <span class="c-string">" "</span>);
+            n++;
+        }
+
+        <span class="c-comment">// DO-WHILE — executes at least once</span>
+        <span class="c-type">int</span> count = <span class="c-num">10</span>;
+        <span class="c-keyword">do</span> {
+            System.out.<span class="c-method">println</span>(<span class="c-string">"Runs once even if false: "</span> + count);
+            count++;
+        } <span class="c-keyword">while</span> (count < <span class="c-num">5</span>);  <span class="c-comment">// condition false, but ran once ✓</span>
+
+        <span class="c-comment">// BREAK — exit the loop immediately</span>
+        <span class="c-keyword">for</span> (<span class="c-type">int</span> i = <span class="c-num">1</span>; i <= <span class="c-num">10</span>; i++) {
+            <span class="c-keyword">if</span> (i == <span class="c-num">5</span>) <span class="c-keyword">break</span>;   <span class="c-comment">// stops at 5</span>
+            System.out.<span class="c-method">print</span>(i + <span class="c-string">" "</span>);  <span class="c-comment">// 1 2 3 4</span>
+        }
+
+        <span class="c-comment">// CONTINUE — skip current iteration</span>
+        <span class="c-keyword">for</span> (<span class="c-type">int</span> i = <span class="c-num">1</span>; i <= <span class="c-num">5</span>; i++) {
+            <span class="c-keyword">if</span> (i == <span class="c-num">3</span>) <span class="c-keyword">continue</span>;  <span class="c-comment">// skips 3</span>
+            System.out.<span class="c-method">print</span>(i + <span class="c-string">" "</span>);  <span class="c-comment">// 1 2 4 5</span>
+        }
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- Classes & Objects -->
+            <section class="topic-section hidden" id="classes-objects">
+                <div class="section-header">
+                    <span class="unit-tag u2-tag">Unit II</span>
+                    <h1>Classes & Objects</h1>
+                    <p class="subtitle">Blueprint vs Instance — the core of Java</p>
+                </div>
+                <div class="theory-block">
+                    <h3>📘 Classes and Objects</h3>
+                    <p>In Java, a <strong>class</strong> is a template that defines properties (variables) and behaviors
+                        (methods) for objects. An <strong>object</strong> is a concrete instance of a class.</p>
+                    <ul>
+                        <li><strong>Instance variables</strong> – declared inside a class but outside methods; each
+                            object gets its own copy.</li>
+                        <li><strong>Local variables</strong> – declared inside methods/constructors/blocks.</li>
+                        <li><strong>Object creation</strong> – Using <code>new</code> keyword: allocates memory,
+                            initializes instance variables, and invokes constructor.</li>
+                        <li><strong>Accessing members</strong> – via dot operator: <code>objectName.member</code>.</li>
+                    </ul>
+                    <p>Memory: Objects are stored in heap; reference variables in stack.</p>
+                </div>
+                <div class="tip-box">
+                    <span class="tip-label">💡 Remember</span>
+                    <p><strong>Class</strong> = Blueprint/Template (like the design of a car)<br>
+                        <strong>Object</strong> = Real instance created from the class (like an actual car)
+                    </p>
+                </div>
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">ClassesObjects.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-comment">// Class Declaration</span>
+<span class="c-keyword">class</span> <span class="c-class">Car</span> {
+    <span class="c-comment">// Variables (instance variables)</span>
+    <span class="c-type">String</span> brand;
+    <span class="c-type">int</span>    speed;
+    <span class="c-type">String</span> color;
+
+    <span class="c-comment">// Methods</span>
+    <span class="c-keyword">void</span> <span class="c-method">accelerate</span>() {
+        speed += <span class="c-num">10</span>;
+        System.out.<span class="c-method">println</span>(brand + <span class="c-string">" speed: "</span> + speed);
+    }
+
+    <span class="c-keyword">void</span> <span class="c-method">displayInfo</span>() {
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Brand: "</span> + brand + <span class="c-string">", Color: "</span> + color);
+    }
+}
+
+<span class="c-keyword">public class</span> <span class="c-class">Main</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+
+        <span class="c-comment">// Creating Objects</span>
+        <span class="c-class">Car</span> car1 = <span class="c-keyword">new</span> <span class="c-class">Car</span>();  <span class="c-comment">// object 1</span>
+        <span class="c-class">Car</span> car2 = <span class="c-keyword">new</span> <span class="c-class">Car</span>();  <span class="c-comment">// object 2</span>
+
+        <span class="c-comment">// Accessing members using dot (.) operator</span>
+        car1.brand = <span class="c-string">"Toyota"</span>;
+        car1.color = <span class="c-string">"Red"</span>;
+        car1.speed = <span class="c-num">60</span>;
+
+        car2.brand = <span class="c-string">"BMW"</span>;
+        car2.color = <span class="c-string">"Black"</span>;
+        car2.speed = <span class="c-num">80</span>;
+
+        car1.<span class="c-method">displayInfo</span>();  <span class="c-comment">// Brand: Toyota, Color: Red</span>
+        car1.<span class="c-method">accelerate</span>();   <span class="c-comment">// Toyota speed: 70</span>
+        car2.<span class="c-method">displayInfo</span>();  <span class="c-comment">// Brand: BMW, Color: Black</span>
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- Constructors -->
+            <section class="topic-section hidden" id="constructors">
+                <div class="section-header">
+                    <span class="unit-tag u2-tag">Unit II</span>
+                    <h1>Constructors</h1>
+                    <p class="subtitle">Special method to initialize objects + this keyword</p>
+                </div>
+                <div class="theory-block">
+                    <h3>📘 Constructors</h3>
+                    <p>A constructor is a special method that is called automatically when an object is created. It has
+                        the same name as the class and no return type (not even void).</p>
+                    <ul>
+                        <li><strong>Default constructor</strong> – provided by compiler if no constructor is written.
+                            Initializes fields to default values.</li>
+                        <li><strong>Parameterized constructor</strong> – accepts arguments for custom initialization.
+                        </li>
+                        <li><strong>Copy constructor</strong> – creates a new object using another object of the same
+                            class.</li>
+                        <li><strong>Constructor overloading</strong> – multiple constructors with different parameter
+                            lists.</li>
+                        <li><strong>'this' keyword</strong> – refers to the current object; used to distinguish instance
+                            variables from parameters.</li>
+                    </ul>
+                </div>
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">Constructors.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-keyword">class</span> <span class="c-class">Student</span> {
+    <span class="c-type">String</span> name;
+    <span class="c-type">int</span>    rollNo;
+    <span class="c-type">double</span> cgpa;
+
+    <span class="c-comment">// Default Constructor (no parameters)</span>
+    <span class="c-class">Student</span>() {
+        name   = <span class="c-string">"Unknown"</span>;
+        rollNo = <span class="c-num">0</span>;
+        cgpa   = <span class="c-num">0.0</span>;
+    }
+
+    <span class="c-comment">// Parameterized Constructor</span>
+    <span class="c-comment">// "this" refers to the current object</span>
+    <span class="c-class">Student</span>(<span class="c-type">String</span> name, <span class="c-type">int</span> rollNo, <span class="c-type">double</span> cgpa) {
+        <span class="c-keyword">this</span>.name   = name;    <span class="c-comment">// this.name = field, name = parameter</span>
+        <span class="c-keyword">this</span>.rollNo = rollNo;
+        <span class="c-keyword">this</span>.cgpa   = cgpa;
+    }
+
+    <span class="c-comment">// Copy Constructor</span>
+    <span class="c-class">Student</span>(<span class="c-class">Student</span> other) {
+        <span class="c-keyword">this</span>.name   = other.name;
+        <span class="c-keyword">this</span>.rollNo = other.rollNo;
+        <span class="c-keyword">this</span>.cgpa   = other.cgpa;
+    }
+
+    <span class="c-keyword">void</span> <span class="c-method">display</span>() {
+        System.out.<span class="c-method">println</span>(rollNo + <span class="c-string">" | "</span> + name + <span class="c-string">" | CGPA: "</span> + cgpa);
+    }
+}
+
+<span class="c-keyword">public class</span> <span class="c-class">Main</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+
+        <span class="c-class">Student</span> s1 = <span class="c-keyword">new</span> <span class="c-class">Student</span>();                        <span class="c-comment">// default</span>
+        <span class="c-class">Student</span> s2 = <span class="c-keyword">new</span> <span class="c-class">Student</span>(<span class="c-string">"Abhishek"</span>, <span class="c-num">231001</span>, <span class="c-num">8.5</span>);   <span class="c-comment">// parameterized</span>
+        <span class="c-class">Student</span> s3 = <span class="c-keyword">new</span> <span class="c-class">Student</span>(s2);                       <span class="c-comment">// copy</span>
+
+        s1.<span class="c-method">display</span>();  <span class="c-comment">// 0 | Unknown | CGPA: 0.0</span>
+        s2.<span class="c-method">display</span>();  <span class="c-comment">// 231001 | Abhishek | CGPA: 8.5</span>
+        s3.<span class="c-method">display</span>();  <span class="c-comment">// 231001 | Abhishek | CGPA: 8.5</span>
+    }
+}</code></pre>
+                </div>
+
+                <div class="tip-box">
+                    <span class="tip-label">📌 Pass by Value vs Pass by Reference</span>
+                    <p><strong>Primitive types</strong> (int, double) → passed by <em>value</em> (copy). Changes don't
+                        affect original.<br>
+                        <strong>Objects</strong> → passed by <em>reference</em> (address). Changes affect the original
+                        object.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Methods -->
+            <section class="topic-section hidden" id="methods">
+                <div class="section-header">
+                    <span class="unit-tag u2-tag">Unit II</span>
+                    <h1>Methods, Static & Final</h1>
+                    <p class="subtitle">Method overloading, visibility, static, final</p>
+                </div>
+                <div class="theory-block">
+                    <h3>📘 Methods &amp; Access Modifiers</h3>
+
+                    <h4>Methods</h4>
+                    <p>A block of code that performs a specific task. Used to avoid repeating code. Methods can have no
+                        return value (<code>void</code>), have a return value (e.g., <code>int</code>), and can take
+                        parameters.</p>
+
+                    <h4>Access Modifiers</h4>
+                    <ul>
+                        <li><strong>private</strong>: Accessible only inside the same class (Most restricted).</li>
+                        <li><strong>default</strong>: Accessible within the same package (no keyword needed).</li>
+                        <li><strong>protected</strong>: Accessible within same package AND in subclasses.</li>
+                        <li><strong>public</strong>: Accessible from everywhere.</li>
+                    </ul>
+
+                    <h4>static vs final</h4>
+                    <div class="two-col" style="margin-bottom: 0;">
+                        <div class="col-card">
+                            <h5>static Keyword</h5>
+                            <p>Means the member belongs to the class, not objects.</p>
+                            <ul>
+                                <li><strong>Variable</strong>: Shared by all objects (e.g., college name).</li>
+                                <li><strong>Method</strong>: Can be called without creating an object. Only accesses
+                                    static members.</li>
+                            </ul>
+                        </div>
+                        <div class="col-card">
+                            <h5>final Keyword</h5>
+                            <p>Means something cannot be changed.</p>
+                            <ul>
+                                <li><strong>Variable</strong>: Becomes a constant.</li>
+                                <li><strong>Method</strong>: Cannot be overridden by child class.</li>
+                                <li><strong>Class</strong>: Cannot be inherited.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <p style="margin-top: 0.5rem; font-style: italic;">🧠 Memory trick: <strong>static = shared</strong>
+                        | <strong>final = fixed</strong>.</p>
+                </div>
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">Methods.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-keyword">class</span> <span class="c-class">Calculator</span> {
+
+    <span class="c-comment">// METHOD OVERLOADING — same name, different parameters</span>
+    <span class="c-type">int</span>    <span class="c-method">add</span>(<span class="c-type">int</span> a, <span class="c-type">int</span> b)          { <span class="c-keyword">return</span> a + b; }
+    <span class="c-type">double</span> <span class="c-method">add</span>(<span class="c-type">double</span> a, <span class="c-type">double</span> b)    { <span class="c-keyword">return</span> a + b; }
+    <span class="c-type">int</span>    <span class="c-method">add</span>(<span class="c-type">int</span> a, <span class="c-type">int</span> b, <span class="c-type">int</span> c) { <span class="c-keyword">return</span> a + b + c; }
+
+    <span class="c-comment">// STATIC method — call without creating object</span>
+    <span class="c-keyword">static</span> <span class="c-type">int</span> <span class="c-method">square</span>(<span class="c-type">int</span> n) { <span class="c-keyword">return</span> n * n; }
+
+    <span class="c-comment">// STATIC variable — shared across all objects</span>
+    <span class="c-keyword">static</span> <span class="c-type">int</span> totalCalcs = <span class="c-num">0</span>;
+
+    <span class="c-comment">// FINAL method — cannot be overridden in subclass</span>
+    <span class="c-keyword">final void</span> <span class="c-method">printPolicy</span>() {
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Always returns accurate results."</span>);
+    }
+}
+
+<span class="c-comment">// FINAL CLASS — cannot be extended/inherited</span>
+<span class="c-keyword">final class</span> <span class="c-class">Constants</span> {
+    <span class="c-keyword">static final double</span> PI  = <span class="c-num">3.14159</span>;  <span class="c-comment">// final variable — constant</span>
+    <span class="c-keyword">static final double</span> E   = <span class="c-num">2.71828</span>;
+}
+
+<span class="c-keyword">public class</span> <span class="c-class">Main</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+        <span class="c-class">Calculator</span> calc = <span class="c-keyword">new</span> <span class="c-class">Calculator</span>();
+        System.out.<span class="c-method">println</span>(calc.<span class="c-method">add</span>(<span class="c-num">2</span>, <span class="c-num">3</span>));         <span class="c-comment">// 5</span>
+        System.out.<span class="c-method">println</span>(calc.<span class="c-method">add</span>(<span class="c-num">2.5</span>, <span class="c-num">3.1</span>));    <span class="c-comment">// 5.6</span>
+        System.out.<span class="c-method">println</span>(calc.<span class="c-method">add</span>(<span class="c-num">1</span>, <span class="c-num">2</span>, <span class="c-num">3</span>));    <span class="c-comment">// 6</span>
+        System.out.<span class="c-method">println</span>(<span class="c-class">Calculator</span>.<span class="c-method">square</span>(<span class="c-num">5</span>)); <span class="c-comment">// 25 (no object)</span>
+        System.out.<span class="c-method">println</span>(<span class="c-class">Constants</span>.PI);          <span class="c-comment">// 3.14159</span>
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- ===================== UNIT III ===================== -->
+
+            <!-- Inheritance -->
+            <section class="topic-section hidden" id="inheritance">
+                <div class="section-header">
+                    <span class="unit-tag u3-tag">Unit III</span>
+                    <h1>Inheritance</h1>
+                    <p class="subtitle">Types, super keyword, method overriding, dynamic dispatch</p>
+                </div>
+
+                <div class="theory-block">
+                    <h3>📘 Inheritance</h3>
+                    <p>Inheritance allows a class (child/subclass) to acquire properties and methods of another class
+                        (parent/superclass). It represents <strong>IS-A</strong> relationship.</p>
+                    <ul>
+                        <li><strong>extends</strong> keyword is used.</li>
+                        <li>Types: Single, Multilevel, Hierarchical. (Multiple inheritance is not supported via classes,
+                            only interfaces).</li>
+                        <li><strong>super</strong> keyword: refers to parent class; used to call parent
+                            constructor/methods.</li>
+                        <li><strong>Method overriding</strong>: Subclass provides a specific implementation of a method
+                            already defined in superclass. Must have same signature; return type can be covariant.
+                            Cannot reduce visibility. Use <code>@Override</code> annotation.</li>
+                        <li><strong>Dynamic method dispatch</strong>: Parent reference holding child object; at runtime
+                            child's overridden method is called (polymorphism).</li>
+                    </ul>
+                </div>
+
+                <div class="concept-grid">
+                    <div class="concept-card card-blue">
+                        <h3>Single</h3>
+                        <p>A → B</p><code>B extends A</code>
+                    </div>
+                    <div class="concept-card card-green">
+                        <h3>Multilevel</h3>
+                        <p>A → B → C</p><code>C extends B extends A</code>
+                    </div>
+                    <div class="concept-card card-orange">
+                        <h3>Hierarchical</h3>
+                        <p>A → B, A → C</p><code>B extends A, C extends A</code>
+                    </div>
+                    <div class="concept-card card-pink">
+                        <h3>Multiple</h3>
+                        <p>A + B → C</p><code>Not via classes (use Interface)</code>
+                    </div>
+                </div>
+
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">Inheritance.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-comment">// Parent class</span>
+<span class="c-keyword">class</span> <span class="c-class">Animal</span> {
+    <span class="c-type">String</span> name;
+
+    <span class="c-class">Animal</span>(<span class="c-type">String</span> name) { <span class="c-keyword">this</span>.name = name; }
+
+    <span class="c-keyword">void</span> <span class="c-method">eat</span>()   { System.out.<span class="c-method">println</span>(name + <span class="c-string">" eats"</span>); }
+    <span class="c-keyword">void</span> <span class="c-method">sound</span>() { System.out.<span class="c-method">println</span>(<span class="c-string">"Some sound"</span>); }
+}
+
+<span class="c-comment">// Child class — inherits Animal</span>
+<span class="c-keyword">class</span> <span class="c-class">Dog</span> <span class="c-keyword">extends</span> <span class="c-class">Animal</span> {
+
+    <span class="c-class">Dog</span>(<span class="c-type">String</span> name) {
+        <span class="c-keyword">super</span>(name);  <span class="c-comment">// call parent constructor</span>
+    }
+
+    <span class="c-comment">// METHOD OVERRIDING — redefine parent method</span>
+    @Override
+    <span class="c-keyword">void</span> <span class="c-method">sound</span>() { System.out.<span class="c-method">println</span>(name + <span class="c-string">" says: Woof!"</span>); }
+
+    <span class="c-keyword">void</span> <span class="c-method">fetch</span>() { System.out.<span class="c-method">println</span>(name + <span class="c-string">" fetches the ball"</span>); }
+}
+
+<span class="c-keyword">class</span> <span class="c-class">Cat</span> <span class="c-keyword">extends</span> <span class="c-class">Animal</span> {
+    <span class="c-class">Cat</span>(<span class="c-type">String</span> name) { <span class="c-keyword">super</span>(name); }
+
+    @Override
+    <span class="c-keyword">void</span> <span class="c-method">sound</span>() { System.out.<span class="c-method">println</span>(name + <span class="c-string">" says: Meow!"</span>); }
+}
+
+<span class="c-keyword">public class</span> <span class="c-class">Main</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+
+        <span class="c-class">Dog</span> d = <span class="c-keyword">new</span> <span class="c-class">Dog</span>(<span class="c-string">"Bruno"</span>);
+        d.<span class="c-method">eat</span>();    <span class="c-comment">// inherited from Animal → Bruno eats</span>
+        d.<span class="c-method">sound</span>();  <span class="c-comment">// overridden    → Bruno says: Woof!</span>
+        d.<span class="c-method">fetch</span>(); <span class="c-comment">// Dog's own     → Bruno fetches the ball</span>
+
+        <span class="c-comment">// DYNAMIC METHOD DISPATCH — parent ref, child object</span>
+        <span class="c-class">Animal</span> a = <span class="c-keyword">new</span> <span class="c-class">Cat</span>(<span class="c-string">"Kitty"</span>);
+        a.<span class="c-method">sound</span>();  <span class="c-comment">// calls Cat's sound() at runtime → Kitty says: Meow!</span>
+
+        <span class="c-comment">// Using super to call parent method from child</span>
+        <span class="c-keyword">class</span> <span class="c-class">Puppy</span> <span class="c-keyword">extends</span> <span class="c-class">Dog</span> {
+            <span class="c-class">Puppy</span>(<span class="c-type">String</span> n) { <span class="c-keyword">super</span>(n); }
+            <span class="c-keyword">void</span> <span class="c-method">test</span>() {
+                <span class="c-keyword">super</span>.<span class="c-method">sound</span>(); <span class="c-comment">// calls Dog's sound()</span>
+            }
+        }
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- Abstract -->
+            <section class="topic-section hidden" id="abstract">
+                <div class="section-header">
+                    <span class="unit-tag u3-tag">Unit III</span>
+                    <h1>Abstract Class & Methods</h1>
+                    <p class="subtitle">Partial abstraction — cannot instantiate directly</p>
+                </div>
+                <div class="theory-block">
+                    <h3>📘 Abstract Classes & Methods</h3>
+                    <ul>
+                        <li>An <strong>abstract class</strong> is declared with <code>abstract</code> keyword; it may
+                            contain abstract methods (no body) and concrete methods.</li>
+                        <li><strong>Cannot be instantiated</strong>; must be subclassed.</li>
+                        <li>An <strong>abstract method</strong> forces subclass to provide implementation (override).
+                        </li>
+                        <li>Used to provide common base with partial implementation. Can have constructors, instance
+                            variables.</li>
+                    </ul>
+                </div>
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">AbstractDemo.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-comment">// Abstract class — cannot create object directly</span>
+<span class="c-keyword">abstract class</span> <span class="c-class">Shape</span> {
+    <span class="c-type">String</span> color;
+
+    <span class="c-comment">// Abstract method — no body, MUST be overridden</span>
+    <span class="c-keyword">abstract double</span> <span class="c-method">area</span>();
+
+    <span class="c-comment">// Regular method — can have body</span>
+    <span class="c-keyword">void</span> <span class="c-method">displayColor</span>() {
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Color: "</span> + color);
+    }
+}
+
+<span class="c-keyword">class</span> <span class="c-class">Circle</span> <span class="c-keyword">extends</span> <span class="c-class">Shape</span> {
+    <span class="c-type">double</span> radius;
+
+    <span class="c-class">Circle</span>(<span class="c-type">double</span> r, <span class="c-type">String</span> c) { radius = r; color = c; }
+
+    @Override
+    <span class="c-keyword">double</span> <span class="c-method">area</span>() { <span class="c-keyword">return</span> <span class="c-num">3.14</span> * radius * radius; }
+}
+
+<span class="c-keyword">class</span> <span class="c-class">Rectangle</span> <span class="c-keyword">extends</span> <span class="c-class">Shape</span> {
+    <span class="c-type">double</span> length, width;
+
+    <span class="c-class">Rectangle</span>(<span class="c-type">double</span> l, <span class="c-type">double</span> w) { length = l; width = w; color = <span class="c-string">"Blue"</span>; }
+
+    @Override
+    <span class="c-keyword">double</span> <span class="c-method">area</span>() { <span class="c-keyword">return</span> length * width; }
+}
+
+<span class="c-keyword">public class</span> <span class="c-class">Main</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+        <span class="c-comment">// Shape s = new Shape(); // ERROR — cannot instantiate abstract class</span>
+
+        <span class="c-class">Circle</span>    c = <span class="c-keyword">new</span> <span class="c-class">Circle</span>(<span class="c-num">5.0</span>, <span class="c-string">"Red"</span>);
+        <span class="c-class">Rectangle</span> r = <span class="c-keyword">new</span> <span class="c-class">Rectangle</span>(<span class="c-num">4.0</span>, <span class="c-num">6.0</span>);
+
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Circle area: "</span>    + c.<span class="c-method">area</span>());  <span class="c-comment">// 78.5</span>
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Rectangle area: "</span> + r.<span class="c-method">area</span>());  <span class="c-comment">// 24.0</span>
+        c.<span class="c-method">displayColor</span>();  <span class="c-comment">// Color: Red</span>
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- Interfaces -->
+            <section class="topic-section hidden" id="interfaces">
+                <div class="section-header">
+                    <span class="unit-tag u3-tag">Unit III</span>
+                    <h1>Interfaces</h1>
+                    <p class="subtitle">100% abstraction + multiple inheritance solution</p>
+                </div>
+                <div class="theory-block">
+                    <h3>📘 Interfaces</h3>
+                    <p>An interface is a reference type that contains only abstract methods (before Java 8) and
+                        constants. It provides full abstraction and supports multiple inheritance.</p>
+                    <ul>
+                        <li>Methods are implicitly <code>public abstract</code>; variables are
+                            <code>public static final</code>.
+                        </li>
+                        <li>A class implements an interface using <code>implements</code> keyword and must override all
+                            its methods.</li>
+                        <li>Java 8+ allows <strong>default</strong> methods (with body) and <strong>static</strong>
+                            methods in interfaces.</li>
+                        <li>Multiple inheritance: a class can implement multiple interfaces.</li>
+                        <li>Interface can extend another interface.</li>
+                    </ul>
+                </div>
+                <div class="two-col">
+                    <div class="col-card">
+                        <h3>Abstract Class vs Interface</h3>
+                        <p>Abstract class: partial implementation, can have constructors<br>
+                            Interface: all abstract (by default), no constructors, supports multiple inheritance</p>
+                    </div>
+                    <div class="col-card">
+                        <h3>When to use Interface?</h3>
+                        <p>When you need multiple inheritance OR want to define a contract that multiple unrelated
+                            classes must follow.</p>
+                    </div>
+                </div>
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">InterfaceDemo.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-comment">// Interface Declaration</span>
+<span class="c-keyword">interface</span> <span class="c-class">Flyable</span> {
+    <span class="c-type">int</span> MAX_ALTITUDE = <span class="c-num">10000</span>;  <span class="c-comment">// implicitly public static final</span>
+    <span class="c-keyword">void</span> <span class="c-method">fly</span>();                 <span class="c-comment">// implicitly public abstract</span>
+
+    <span class="c-comment">// Default method (Java 8+)</span>
+    <span class="c-keyword">default void</span> <span class="c-method">land</span>() {
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Landing safely..."</span>);
+    }
+
+    <span class="c-comment">// Static method (Java 8+)</span>
+    <span class="c-keyword">static void</span> <span class="c-method">info</span>() {
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Flyable interface"</span>);
+    }
+}
+
+<span class="c-keyword">interface</span> <span class="c-class">Swimmable</span> {
+    <span class="c-keyword">void</span> <span class="c-method">swim</span>();
+}
+
+<span class="c-comment">// Implementing MULTIPLE interfaces</span>
+<span class="c-keyword">class</span> <span class="c-class">Duck</span> <span class="c-keyword">implements</span> <span class="c-class">Flyable</span>, <span class="c-class">Swimmable</span> {
+    <span class="c-keyword">public void</span> <span class="c-method">fly</span>()  { System.out.<span class="c-method">println</span>(<span class="c-string">"Duck is flying"</span>); }
+    <span class="c-keyword">public void</span> <span class="c-method">swim</span>() { System.out.<span class="c-method">println</span>(<span class="c-string">"Duck is swimming"</span>); }
+}
+
+<span class="c-comment">// Interface Inheritance</span>
+<span class="c-keyword">interface</span> <span class="c-class">SuperBird</span> <span class="c-keyword">extends</span> <span class="c-class">Flyable</span>, <span class="c-class">Swimmable</span> {
+    <span class="c-keyword">void</span> <span class="c-method">dive</span>();
+}
+
+<span class="c-keyword">public class</span> <span class="c-class">Main</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+        <span class="c-class">Duck</span> d = <span class="c-keyword">new</span> <span class="c-class">Duck</span>();
+        d.<span class="c-method">fly</span>();    <span class="c-comment">// Duck is flying</span>
+        d.<span class="c-method">swim</span>();   <span class="c-comment">// Duck is swimming</span>
+        d.<span class="c-method">land</span>();   <span class="c-comment">// default method → Landing safely...</span>
+        <span class="c-class">Flyable</span>.<span class="c-method">info</span>();  <span class="c-comment">// static method → Flyable interface</span>
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- Arrays -->
+            <section class="topic-section hidden" id="arrays">
+                <div class="section-header">
+                    <span class="unit-tag u3-tag">Unit III</span>
+                    <h1>Arrays</h1>
+                    <p class="subtitle">1D, 2D arrays — declaration, traversal, search, update</p>
+                </div>
+                <div class="theory-block">
+                    <h3>📘 Arrays</h3>
+                    <p>An array is a fixed-size, indexed collection of elements of the same type. Length is immutable
+                        after creation.</p>
+                    <ul>
+                        <li>Declaration: <code>type[] var;</code> or <code>type var[];</code></li>
+                        <li>Creation: <code>new type[size]</code> or inline <code>{val1, val2}</code>.</li>
+                        <li>2D arrays: array of arrays; rows can have different lengths (jagged arrays).</li>
+                        <li><strong>ArrayIndexOutOfBoundsException</strong> if invalid index.</li>
+                        <li><code>java.util.Arrays</code> provides utility methods like <code>sort()</code>,
+                            <code>binarySearch()</code>, <code>copyOf()</code>.
+                        </li>
+                    </ul>
+                </div>
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">Arrays.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-keyword">import</span> java.util.Arrays;
+
+<span class="c-keyword">public class</span> <span class="c-class">ArrayDemo</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+
+        <span class="c-comment">// Declaration & Initialization</span>
+        <span class="c-type">int</span>[] marks = {<span class="c-num">85</span>, <span class="c-num">90</span>, <span class="c-num">78</span>, <span class="c-num">92</span>, <span class="c-num">88</span>};
+        <span class="c-type">int</span>[] scores = <span class="c-keyword">new</span> <span class="c-type">int</span>[<span class="c-num">5</span>];  <span class="c-comment">// default 0</span>
+
+        <span class="c-comment">// Traversal</span>
+        System.out.<span class="c-method">print</span>(<span class="c-string">"Marks: "</span>);
+        <span class="c-keyword">for</span> (<span class="c-type">int</span> m : marks) System.out.<span class="c-method">print</span>(m + <span class="c-string">" "</span>);
+
+        <span class="c-comment">// Search (Linear)</span>
+        <span class="c-type">int</span> target = <span class="c-num">92</span>, found = -<span class="c-num">1</span>;
+        <span class="c-keyword">for</span> (<span class="c-type">int</span> i = <span class="c-num">0</span>; i < marks.length; i++) {
+            <span class="c-keyword">if</span> (marks[i] == target) { found = i; <span class="c-keyword">break</span>; }
+        }
+        System.out.<span class="c-method">println</span>(<span class="c-string">"\n92 found at index: "</span> + found); <span class="c-comment">// 3</span>
+
+        <span class="c-comment">// Update</span>
+        marks[<span class="c-num">2</span>] = <span class="c-num">95</span>;
+
+        <span class="c-comment">// Copy array</span>
+        <span class="c-type">int</span>[] copy = Arrays.<span class="c-method">copyOf</span>(marks, marks.length);
+
+        <span class="c-comment">// Sort</span>
+        Arrays.<span class="c-method">sort</span>(marks);
+        System.out.<span class="c-method">println</span>(Arrays.<span class="c-method">toString</span>(marks));  <span class="c-comment">// [85, 88, 90, 92, 95]</span>
+
+        <span class="c-comment">// ── 2D Array ───────────────────────────────────</span>
+        <span class="c-type">int</span>[][] matrix = {
+            {<span class="c-num">1</span>, <span class="c-num">2</span>, <span class="c-num">3</span>},
+            {<span class="c-num">4</span>, <span class="c-num">5</span>, <span class="c-num">6</span>},
+            {<span class="c-num">7</span>, <span class="c-num">8</span>, <span class="c-num">9</span>}
+        };
+
+        <span class="c-comment">// Print matrix</span>
+        <span class="c-keyword">for</span> (<span class="c-type">int</span> i = <span class="c-num">0</span>; i < matrix.length; i++) {
+            <span class="c-keyword">for</span> (<span class="c-type">int</span> j = <span class="c-num">0</span>; j < matrix[i].length; j++) {
+                System.out.<span class="c-method">print</span>(matrix[i][j] + <span class="c-string">" "</span>);
+            }
+            System.out.<span class="c-method">println</span>();
+        }
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- ArrayList -->
+            <section class="topic-section hidden" id="arraylist">
+                <div class="section-header">
+                    <span class="unit-tag u3-tag">Unit III</span>
+                    <h1>ArrayList</h1>
+                    <p class="subtitle">Dynamic array — grows/shrinks automatically</p>
+                </div>
+                <div class="theory-block">
+                    <h3>📘 ArrayList (Dynamic Array)</h3>
+                    <p>Part of <code>java.util</code> package. It can change size dynamically. Good for adding/removing
+                        elements.</p>
+                    <ul>
+                        <li>Stores objects (uses generics: <code>ArrayList&lt;String&gt;</code>).</li>
+                        <li>Key methods: <code>add()</code>, <code>get(index)</code>, <code>set(index, val)</code>,
+                            <code>remove()</code>, <code>size()</code>, <code>contains()</code>, <code>indexOf()</code>.
+                        </li>
+                        <li>Can be sorted via <code>Collections.sort()</code>.</li>
+                        <li>Not synchronized (use Vector if thread-safe needed).</li>
+                    </ul>
+                </div>
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">ArrayListDemo.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-keyword">import</span> java.util.ArrayList;
+<span class="c-keyword">import</span> java.util.Collections;
+
+<span class="c-keyword">public class</span> <span class="c-class">ArrayListDemo</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+
+        <span class="c-class">ArrayList</span>&lt;<span class="c-type">String</span>&gt; students = <span class="c-keyword">new</span> <span class="c-class">ArrayList</span>&lt;&gt;();
+
+        <span class="c-comment">// Add elements</span>
+        students.<span class="c-method">add</span>(<span class="c-string">"Abhishek"</span>);
+        students.<span class="c-method">add</span>(<span class="c-string">"Rohit"</span>);
+        students.<span class="c-method">add</span>(<span class="c-string">"Priya"</span>);
+        students.<span class="c-method">add</span>(<span class="c-num">1</span>, <span class="c-string">"Sneha"</span>);  <span class="c-comment">// insert at index 1</span>
+
+        <span class="c-comment">// Access</span>
+        System.out.<span class="c-method">println</span>(students.<span class="c-method">get</span>(<span class="c-num">0</span>));    <span class="c-comment">// Abhishek</span>
+        System.out.<span class="c-method">println</span>(students.<span class="c-method">size</span>());   <span class="c-comment">// 4</span>
+
+        <span class="c-comment">// Update</span>
+        students.<span class="c-method">set</span>(<span class="c-num">2</span>, <span class="c-string">"Rahul"</span>);
+
+        <span class="c-comment">// Remove</span>
+        students.<span class="c-method">remove</span>(<span class="c-string">"Rohit"</span>);     <span class="c-comment">// by value</span>
+        students.<span class="c-method">remove</span>(<span class="c-num">0</span>);           <span class="c-comment">// by index</span>
+
+        <span class="c-comment">// Search</span>
+        System.out.<span class="c-method">println</span>(students.<span class="c-method">contains</span>(<span class="c-string">"Priya"</span>)); <span class="c-comment">// true</span>
+        System.out.<span class="c-method">println</span>(students.<span class="c-method">indexOf</span>(<span class="c-string">"Priya"</span>));   <span class="c-comment">// index</span>
+
+        <span class="c-comment">// Sort and iterate</span>
+        Collections.<span class="c-method">sort</span>(students);
+        <span class="c-keyword">for</span> (<span class="c-type">String</span> s : students) System.out.<span class="c-method">println</span>(s);
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- ===================== UNIT IV ===================== -->
+
+            <!-- Packages -->
+            <section class="topic-section hidden" id="packages">
+                <div class="section-header">
+                    <span class="unit-tag u4-tag">Unit IV</span>
+                    <h1>Packages</h1>
+                    <p class="subtitle">Organizing classes + access control</p>
+                </div>
+                <div class="theory-block">
+                    <h3>📘 Packages in Java</h3>
+                    <p>A package is a namespace that groups related classes, interfaces, and sub-packages. It helps
+                        avoid name conflicts and control access.</p>
+                    <ul>
+                        <li><strong>Built-in packages</strong>: java.lang (auto-imported), java.util, java.io, java.sql,
+                            etc.</li>
+                        <li><strong>User-defined packages</strong>: declared using <code>package</code> keyword at the
+                            top of file.</li>
+                        <li><strong>Import</strong>: <code>import pkg.Class;</code> or <code>import pkg.*;</code>
+                            (static import for static members).</li>
+                        <li><strong>Access levels</strong> (see table in code comments): private (class only), default
+                            (package-private), protected (package + subclasses), public (anywhere).</li>
+                    </ul>
+                </div>
+                <div class="tip-box">
+                    <span class="tip-label">📦 What is a Package?</span>
+                    <p>A package is a folder/namespace that groups related classes. Like chapters in a book.<br>
+                        Examples: <code>java.lang</code> (auto-imported), <code>java.util</code>, <code>java.io</code>
+                    </p>
+                </div>
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">PackageDemo.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-comment">// Defining a package (at very top of file)</span>
+<span class="c-keyword">package</span> com.gbu.students;
+
+<span class="c-comment">// Importing specific class</span>
+<span class="c-keyword">import</span> java.util.Scanner;
+<span class="c-keyword">import</span> java.util.ArrayList;
+
+<span class="c-comment">// Importing entire package (wildcard)</span>
+<span class="c-keyword">import</span> java.util.*;
+
+<span class="c-keyword">public class</span> <span class="c-class">PackageDemo</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+
+        <span class="c-comment">// java.lang is AUTO-imported — always available</span>
+        System.out.<span class="c-method">println</span>(Math.PI);        <span class="c-comment">// 3.14159...</span>
+        System.out.<span class="c-method">println</span>(Math.<span class="c-method">pow</span>(<span class="c-num">2</span>,<span class="c-num">10</span>));   <span class="c-comment">// 1024.0</span>
+        System.out.<span class="c-method">println</span>(Math.<span class="c-method">sqrt</span>(<span class="c-num">144</span>));  <span class="c-comment">// 12.0</span>
+        System.out.<span class="c-method">println</span>(Math.<span class="c-method">abs</span>(-<span class="c-num">50</span>));   <span class="c-comment">// 50</span>
+        System.out.<span class="c-method">println</span>(Math.<span class="c-method">max</span>(<span class="c-num">10</span>,<span class="c-num">20</span>)); <span class="c-comment">// 20</span>
+
+        <span class="c-comment">// Scanner for user input</span>
+        <span class="c-class">Scanner</span> sc = <span class="c-keyword">new</span> <span class="c-class">Scanner</span>(System.in);
+        <span class="c-comment">// int n = sc.nextInt();</span>
+
+        <span class="c-comment">// Random class</span>
+        java.util.<span class="c-class">Random</span> rand = <span class="c-keyword">new</span> java.util.<span class="c-class">Random</span>();
+        <span class="c-type">int</span> r = rand.<span class="c-method">nextInt</span>(<span class="c-num">100</span>);  <span class="c-comment">// random 0-99</span>
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Random: "</span> + r);
+    }
+}
+
+<span class="c-comment">/*
+  Access Modifiers (Visibility):
+  ┌─────────────┬──────────┬───────────┬──────────┬──────────┐
+  │  Modifier   │  Class   │  Package  │ Subclass │  World   │
+  ├─────────────┼──────────┼───────────┼──────────┼──────────┤
+  │  public     │   ✓      │    ✓      │    ✓     │    ✓     │
+  │  protected  │   ✓      │    ✓      │    ✓     │    ✗     │
+  │  (default)  │   ✓      │    ✓      │    ✗     │    ✗     │
+  │  private    │   ✓      │    ✗      │    ✗     │    ✗     │
+  └─────────────┴──────────┴───────────┴──────────┴──────────┘
+*/</span></code></pre>
+                </div>
+            </section>
+
+            <!-- java.util & Math -->
+            <section class="topic-section hidden" id="java-util">
+                <div class="section-header">
+                    <span class="unit-tag u4-tag">Unit IV</span>
+                    <h1>java.util & Date/Time</h1>
+                    <p class="subtitle">Math, Random, Date formatting</p>
+                </div>
+                <div class="theory-block">
+                    <h3>📘 Math, Random, Date/Time classes</h3>
+                    <ul>
+                        <li><strong>java.lang.Math</strong> – static methods for basic math operations (abs, max, min,
+                            sqrt, pow, random, ceil, floor, log).</li>
+                        <li><strong>java.util.Random</strong> – generates pseudo-random numbers (nextInt, nextDouble,
+                            nextBoolean).</li>
+                        <li><strong>Legacy Date</strong> (java.util.Date) and formatting with
+                            <strong>SimpleDateFormat</strong> (not thread-safe).
+                        </li>
+                        <li><strong>Modern java.time</strong> (Java 8+) – LocalDate, LocalTime, LocalDateTime,
+                            DateTimeFormatter – immutable and thread-safe.</li>
+                    </ul>
+                </div>
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">UtilDemo.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-keyword">import</span> java.util.*;
+<span class="c-keyword">import</span> java.text.SimpleDateFormat;
+<span class="c-keyword">import</span> java.time.LocalDate;
+<span class="c-keyword">import</span> java.time.LocalDateTime;
+<span class="c-keyword">import</span> java.time.format.DateTimeFormatter;
+
+<span class="c-keyword">public class</span> <span class="c-class">UtilDemo</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+
+        <span class="c-comment">// ── Math class ─────────────────────────────────</span>
+        System.out.<span class="c-method">println</span>(Math.<span class="c-method">ceil</span>(<span class="c-num">4.2</span>));    <span class="c-comment">// 5.0 (round up)</span>
+        System.out.<span class="c-method">println</span>(Math.<span class="c-method">floor</span>(<span class="c-num">4.9</span>));   <span class="c-comment">// 4.0 (round down)</span>
+        System.out.<span class="c-method">println</span>(Math.<span class="c-method">round</span>(<span class="c-num">4.5</span>));   <span class="c-comment">// 5   (nearest)</span>
+        System.out.<span class="c-method">println</span>(Math.<span class="c-method">log</span>(<span class="c-num">10</span>));    <span class="c-comment">// 2.302...</span>
+        System.out.<span class="c-method">println</span>(Math.<span class="c-method">random</span>());  <span class="c-comment">// 0.0 to 1.0</span>
+
+        <span class="c-comment">// ── Random class ───────────────────────────────</span>
+        <span class="c-class">Random</span> rand = <span class="c-keyword">new</span> <span class="c-class">Random</span>();
+        System.out.<span class="c-method">println</span>(rand.<span class="c-method">nextInt</span>(<span class="c-num">10</span>));    <span class="c-comment">// 0-9</span>
+        System.out.<span class="c-method">println</span>(rand.<span class="c-method">nextDouble</span>());   <span class="c-comment">// 0.0-1.0</span>
+        System.out.<span class="c-method">println</span>(rand.<span class="c-method">nextBoolean</span>()); <span class="c-comment">// true/false</span>
+
+        <span class="c-comment">// ── Date & Time (Legacy) ───────────────────────</span>
+        <span class="c-class">Date</span> now = <span class="c-keyword">new</span> <span class="c-class">Date</span>();
+        <span class="c-class">SimpleDateFormat</span> sdf = <span class="c-keyword">new</span> <span class="c-class">SimpleDateFormat</span>(<span class="c-string">"dd/MM/yyyy HH:mm:ss"</span>);
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Current: "</span> + sdf.<span class="c-method">format</span>(now));
+
+        <span class="c-comment">// ── Date & Time (Modern Java 8+) ──────────────</span>
+        <span class="c-class">LocalDate</span> today = <span class="c-class">LocalDate</span>.<span class="c-method">now</span>();
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Date: "</span> + today);  <span class="c-comment">// 2025-04-28</span>
+
+        <span class="c-class">DateTimeFormatter</span> fmt = <span class="c-class">DateTimeFormatter</span>.<span class="c-method">ofPattern</span>(<span class="c-string">"dd-MM-yyyy"</span>);
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Formatted: "</span> + today.<span class="c-method">format</span>(fmt));
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- Exceptions -->
+            <section class="topic-section hidden" id="exceptions">
+                <div class="section-header">
+                    <span class="unit-tag u4-tag">Unit IV</span>
+                    <h1>Exception Handling</h1>
+                    <p class="subtitle">try, catch, throw, throws, finally</p>
+                </div>
+
+                <div class="theory-block">
+                    <h3>📘 Exception Handling</h3>
+                    <p>An exception is an event that disrupts the normal flow of the program. Handling ensures graceful
+                        recovery.</p>
+                    <ul>
+                        <li><strong>try</strong> – block containing code that may throw an exception.</li>
+                        <li><strong>catch</strong> – handles specific exception type; multiple catch blocks allowed
+                            (more specific first).</li>
+                        <li><strong>finally</strong> – always executes (cleanup), even if exception occurs or return
+                            statement encountered.</li>
+                        <li><strong>throw</strong> – manually throw an exception.</li>
+                        <li><strong>throws</strong> – declares that a method may throw exceptions (used in method
+                            signature).</li>
+                    </ul>
+                    <p>Exception propagation: an exception thrown in a method can be caught higher up the call stack.
+                    </p>
+                </div>
+
+                <div class="info-flow">
+                    <div class="flow-step">
+                        <div class="flow-num">try</div>
+                        <div class="flow-content">
+                            <p>Risky code goes here</p>
+                        </div>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <div class="flow-num">catch</div>
+                        <div class="flow-content">
+                            <p>Handle the error</p>
+                        </div>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <div class="flow-num">finally</div>
+                        <div class="flow-content">
+                            <p>Always executes</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">ExceptionDemo.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-keyword">public class</span> <span class="c-class">ExceptionDemo</span> {
+
+    <span class="c-comment">// throws → declares that method might throw an exception</span>
+    <span class="c-keyword">static void</span> <span class="c-method">divide</span>(<span class="c-type">int</span> a, <span class="c-type">int</span> b) <span class="c-keyword">throws</span> <span class="c-class">ArithmeticException</span> {
+        <span class="c-keyword">if</span> (b == <span class="c-num">0</span>) {
+            <span class="c-comment">// throw → manually throw an exception</span>
+            <span class="c-keyword">throw new</span> <span class="c-class">ArithmeticException</span>(<span class="c-string">"Cannot divide by zero!"</span>);
+        }
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Result: "</span> + (a / b));
+    }
+
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+
+        <span class="c-comment">// Basic try-catch-finally</span>
+        <span class="c-keyword">try</span> {
+            <span class="c-type">int</span> result = <span class="c-num">10</span> / <span class="c-num">0</span>;  <span class="c-comment">// causes ArithmeticException</span>
+        } <span class="c-keyword">catch</span> (<span class="c-class">ArithmeticException</span> e) {
+            System.out.<span class="c-method">println</span>(<span class="c-string">"Caught: "</span> + e.<span class="c-method">getMessage</span>());  <span class="c-comment">// / by zero</span>
+        } <span class="c-keyword">finally</span> {
+            System.out.<span class="c-method">println</span>(<span class="c-string">"Finally always runs ✓"</span>);
+        }
+
+        <span class="c-comment">// Multiple catch blocks</span>
+        <span class="c-keyword">try</span> {
+            <span class="c-type">int</span>[]  arr = <span class="c-keyword">new</span> <span class="c-type">int</span>[<span class="c-num">3</span>];
+            arr[<span class="c-num">5</span>] = <span class="c-num">10</span>;  <span class="c-comment">// ArrayIndexOutOfBoundsException</span>
+        } <span class="c-keyword">catch</span> (<span class="c-class">ArrayIndexOutOfBoundsException</span> e) {
+            System.out.<span class="c-method">println</span>(<span class="c-string">"Array error: "</span> + e.<span class="c-method">getMessage</span>());
+        } <span class="c-keyword">catch</span> (<span class="c-class">NullPointerException</span> e) {
+            System.out.<span class="c-method">println</span>(<span class="c-string">"Null error: "</span> + e.<span class="c-method">getMessage</span>());
+        } <span class="c-keyword">catch</span> (<span class="c-class">Exception</span> e) {
+            System.out.<span class="c-method">println</span>(<span class="c-string">"General error: "</span> + e.<span class="c-method">getMessage</span>());
+        }
+
+        <span class="c-comment">// Using throws</span>
+        <span class="c-keyword">try</span> {
+            <span class="c-method">divide</span>(<span class="c-num">10</span>, <span class="c-num">0</span>);  <span class="c-comment">// throws exception</span>
+        } <span class="c-keyword">catch</span> (<span class="c-class">ArithmeticException</span> e) {
+            System.out.<span class="c-method">println</span>(<span class="c-string">"Handled: "</span> + e.<span class="c-method">getMessage</span>());
+        }
+
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Program continues after exception ✓"</span>);
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- Exception Types -->
+            <section class="topic-section hidden" id="exception-types">
+                <div class="section-header">
+                    <span class="unit-tag u4-tag">Unit IV</span>
+                    <h1>Types of Exceptions</h1>
+                    <p class="subtitle">Checked vs Unchecked — Common exceptions</p>
+                </div>
+                <div class="theory-block">
+                    <h3>📘 Exception Hierarchy</h3>
+                    <p>All exceptions and errors are subclasses of <code>Throwable</code>. Two main branches:</p>
+                    <ul>
+                        <li><strong>Exception</strong> – recoverable; further divided into checked (compile-time) and
+                            unchecked (runtime).</li>
+                        <li><strong>Error</strong> – non-recoverable (e.g., OutOfMemoryError, StackOverflowError) –
+                            should not be caught.</li>
+                    </ul>
+                    <p><strong>Checked exceptions</strong> must be caught or declared (throws). Examples: IOException,
+                        SQLException, ClassNotFoundException.<br>
+                        <strong>Unchecked exceptions</strong> (RuntimeException) are optional to handle; usually
+                        indicate programming bugs. Examples: NullPointerException, ArithmeticException,
+                        ArrayIndexOutOfBoundsException.
+                    </p>
+                </div>
+                <div class="two-col">
+                    <div class="col-card">
+                        <h3>✅ Checked Exception</h3>
+                        <p>Checked at <strong>compile-time</strong>. Must be handled or declared with
+                            <code>throws</code>.
+                        </p>
+                        <ul style="margin-top:8px; padding-left:16px; font-size:0.85rem;">
+                            <li>IOException</li>
+                            <li>SQLException</li>
+                            <li>FileNotFoundException</li>
+                            <li>ClassNotFoundException</li>
+                        </ul>
+                    </div>
+                    <div class="col-card">
+                        <h3>⚠️ Unchecked Exception</h3>
+                        <p>Occurs at <strong>runtime</strong>. Not mandatory to handle.</p>
+                        <ul style="margin-top:8px; padding-left:16px; font-size:0.85rem;">
+                            <li>ArithmeticException</li>
+                            <li>NullPointerException</li>
+                            <li>ArrayIndexOutOfBoundsException</li>
+                            <li>NumberFormatException</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">CommonExceptions.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-keyword">import</span> java.io.*;
+
+<span class="c-keyword">public class</span> <span class="c-class">CommonExceptions</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+
+        <span class="c-comment">// 1. ArithmeticException</span>
+        <span class="c-keyword">try</span> {
+            <span class="c-type">int</span> x = <span class="c-num">10</span> / <span class="c-num">0</span>;
+        } <span class="c-keyword">catch</span> (<span class="c-class">ArithmeticException</span> e) {
+            System.out.<span class="c-method">println</span>(<span class="c-string">"ArithmeticException: "</span> + e.<span class="c-method">getMessage</span>());
+        }
+
+        <span class="c-comment">// 2. NullPointerException</span>
+        <span class="c-keyword">try</span> {
+            <span class="c-type">String</span> s = <span class="c-keyword">null</span>;
+            System.out.<span class="c-method">println</span>(s.<span class="c-method">length</span>());  <span class="c-comment">// calling method on null</span>
+        } <span class="c-keyword">catch</span> (<span class="c-class">NullPointerException</span> e) {
+            System.out.<span class="c-method">println</span>(<span class="c-string">"NullPointerException caught!"</span>);
+        }
+
+        <span class="c-comment">// 3. ArrayIndexOutOfBoundsException</span>
+        <span class="c-keyword">try</span> {
+            <span class="c-type">int</span>[] arr = {<span class="c-num">1</span>, <span class="c-num">2</span>, <span class="c-num">3</span>};
+            System.out.<span class="c-method">println</span>(arr[<span class="c-num">10</span>]);  <span class="c-comment">// index 10 doesn't exist</span>
+        } <span class="c-keyword">catch</span> (<span class="c-class">ArrayIndexOutOfBoundsException</span> e) {
+            System.out.<span class="c-method">println</span>(<span class="c-string">"Array index error!"</span>);
+        }
+
+        <span class="c-comment">// 4. IOException (Checked — must handle)</span>
+        <span class="c-keyword">try</span> {
+            <span class="c-class">FileReader</span> fr = <span class="c-keyword">new</span> <span class="c-class">FileReader</span>(<span class="c-string">"missing.txt"</span>); <span class="c-comment">// file not found</span>
+        } <span class="c-keyword">catch</span> (<span class="c-class">IOException</span> e) {
+            System.out.<span class="c-method">println</span>(<span class="c-string">"IOException: "</span> + e.<span class="c-method">getMessage</span>());
+        }
+
+        <span class="c-comment">/*
+         Exception Hierarchy:
+         Throwable
+          ├── Error (serious, don't catch)
+          │    └── OutOfMemoryError, StackOverflowError
+          └── Exception
+               ├── Checked (IOException, SQLException)
+               └── RuntimeException (Unchecked)
+                    ├── ArithmeticException
+                    ├── NullPointerException
+                    └── ArrayIndexOutOfBoundsException
+        */</span>
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- ===================== UNIT V ===================== -->
+
+            <!-- Strings -->
+            <section class="topic-section hidden" id="strings">
+                <div class="section-header">
+                    <span class="unit-tag u5-tag">Unit V</span>
+                    <h1>String Handling</h1>
+                    <p class="subtitle">String class — manipulation, comparison, searching</p>
+                </div>
+                <div class="theory-block">
+                    <h3>📘 String class (Immutable)</h3>
+                    <p>Strings in Java are objects backed by a character array. They are <strong>immutable</strong>:
+                        once created, cannot be changed. Any modification creates a new String.</p>
+                    <ul>
+                        <li>String literals are stored in the <strong>String pool</strong> to save memory. New strings
+                            via <code>new</code> go to heap.</li>
+                        <li>Important methods: length(), charAt(), substring(), indexOf(), replace(), toUpperCase(),
+                            trim(), split(), equals(), equalsIgnoreCase(), compareTo(), startsWith(), endsWith(),
+                            valueOf().</li>
+                        <li>Concatenation with + operator is translated to StringBuilder internally.</li>
+                    </ul>
+                </div>
+                <div class="tip-box">
+                    <span class="tip-label">💡 String is Immutable</span>
+                    <p>Once created, a String object <strong>cannot be changed</strong>. Any modification creates a new
+                        String object in memory.</p>
+                </div>
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">StringDemo.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-keyword">public class</span> <span class="c-class">StringDemo</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+
+        <span class="c-type">String</span> s = <span class="c-string">"Abhishek Kumar"</span>;
+
+        <span class="c-comment">// ── Basic Info ──────────────────────────────────</span>
+        System.out.<span class="c-method">println</span>(s.<span class="c-method">length</span>());          <span class="c-comment">// 14</span>
+        System.out.<span class="c-method">println</span>(s.<span class="c-method">charAt</span>(<span class="c-num">0</span>));         <span class="c-comment">// A</span>
+        System.out.<span class="c-method">println</span>(s.<span class="c-method">indexOf</span>(<span class="c-string">"Kumar"</span>));  <span class="c-comment">// 9</span>
+        System.out.<span class="c-method">println</span>(s.<span class="c-method">contains</span>(<span class="c-string">"shi"</span>));   <span class="c-comment">// true</span>
+
+        <span class="c-comment">// ── Case Conversion ─────────────────────────────</span>
+        System.out.<span class="c-method">println</span>(s.<span class="c-method">toUpperCase</span>());   <span class="c-comment">// ABHISHEK KUMAR</span>
+        System.out.<span class="c-method">println</span>(s.<span class="c-method">toLowerCase</span>());   <span class="c-comment">// abhishek kumar</span>
+
+        <span class="c-comment">// ── Manipulation ────────────────────────────────</span>
+        System.out.<span class="c-method">println</span>(s.<span class="c-method">substring</span>(<span class="c-num">9</span>));        <span class="c-comment">// Kumar</span>
+        System.out.<span class="c-method">println</span>(s.<span class="c-method">substring</span>(<span class="c-num">0</span>, <span class="c-num">8</span>));    <span class="c-comment">// Abhishek</span>
+        System.out.<span class="c-method">println</span>(s.<span class="c-method">replace</span>(<span class="c-string">"Kumar"</span>, <span class="c-string">"GBU"</span>)); <span class="c-comment">// Abhishek GBU</span>
+        System.out.<span class="c-method">println</span>(<span class="c-string">"  hi  "</span>.<span class="c-method">trim</span>());   <span class="c-comment">// "hi" (remove spaces)</span>
+
+        <span class="c-comment">// ── Comparison ──────────────────────────────────</span>
+        <span class="c-type">String</span> a = <span class="c-string">"hello"</span>, b = <span class="c-string">"HELLO"</span>;
+        System.out.<span class="c-method">println</span>(a.<span class="c-method">equals</span>(b));            <span class="c-comment">// false (case sensitive)</span>
+        System.out.<span class="c-method">println</span>(a.<span class="c-method">equalsIgnoreCase</span>(b));   <span class="c-comment">// true</span>
+        System.out.<span class="c-method">println</span>(a.<span class="c-method">compareTo</span>(b));         <span class="c-comment">// positive (a > b)</span>
+
+        <span class="c-comment">// ── Searching ───────────────────────────────────</span>
+        System.out.<span class="c-method">println</span>(s.<span class="c-method">startsWith</span>(<span class="c-string">"Ab"</span>));   <span class="c-comment">// true</span>
+        System.out.<span class="c-method">println</span>(s.<span class="c-method">endsWith</span>(<span class="c-string">"ar"</span>));    <span class="c-comment">// true</span>
+
+        <span class="c-comment">// ── Conversion ──────────────────────────────────</span>
+        <span class="c-type">String</span> numStr = <span class="c-type">String</span>.<span class="c-method">valueOf</span>(<span class="c-num">42</span>);      <span class="c-comment">// int to String</span>
+        <span class="c-type">int</span>    num    = <span class="c-class">Integer</span>.<span class="c-method">parseInt</span>(<span class="c-string">"42"</span>);  <span class="c-comment">// String to int</span>
+
+        <span class="c-comment">// ── Split ───────────────────────────────────────</span>
+        <span class="c-type">String</span>[] parts = s.<span class="c-method">split</span>(<span class="c-string">" "</span>);
+        <span class="c-keyword">for</span>(<span class="c-type">String</span> p : parts) System.out.<span class="c-method">println</span>(p);  <span class="c-comment">// Abhishek \n Kumar</span>
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- StringBuffer & StringBuilder -->
+            <section class="topic-section hidden" id="stringbuffer">
+                <div class="section-header">
+                    <span class="unit-tag u5-tag">Unit V</span>
+                    <h1>StringBuffer & StringBuilder</h1>
+                    <p class="subtitle">Mutable string alternatives</p>
+                </div>
+                <div class="theory-block">
+                    <h3>📘 Mutable Strings</h3>
+                    <p>When you need to modify a string frequently, use <code>StringBuffer</code> (thread-safe,
+                        synchronized) or <code>StringBuilder</code> (not thread-safe, faster). Both are mutable.</p>
+                    <ul>
+                        <li>Common methods: append(), insert(), replace(), delete(), reverse(), length(), toString().
+                        </li>
+                        <li>StringBuffer is suitable for multi-threaded environment; StringBuilder for single thread.
+                        </li>
+                        <li>Both inherit from <code>AbstractStringBuilder</code>.</li>
+                    </ul>
+                </div>
+                <div class="table-wrapper">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th>String</th>
+                                <th>StringBuffer</th>
+                                <th>StringBuilder</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Mutable</td>
+                                <td>❌ No</td>
+                                <td>✅ Yes</td>
+                                <td>✅ Yes</td>
+                            </tr>
+                            <tr>
+                                <td>Thread-Safe</td>
+                                <td>✅ Yes</td>
+                                <td>✅ Yes (synchronized)</td>
+                                <td>❌ No</td>
+                            </tr>
+                            <tr>
+                                <td>Performance</td>
+                                <td>Slow (new obj)</td>
+                                <td>Slower</td>
+                                <td>⚡ Fastest</td>
+                            </tr>
+                            <tr>
+                                <td>Use When</td>
+                                <td>No changes needed</td>
+                                <td>Multi-thread</td>
+                                <td>Single-thread</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">MutableStrings.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-keyword">public class</span> <span class="c-class">MutableStrings</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+
+        <span class="c-comment">// StringBuffer — thread safe</span>
+        <span class="c-class">StringBuffer</span> sb = <span class="c-keyword">new</span> <span class="c-class">StringBuffer</span>(<span class="c-string">"Hello"</span>);
+        sb.<span class="c-method">append</span>(<span class="c-string">" World"</span>);        <span class="c-comment">// Hello World</span>
+        sb.<span class="c-method">insert</span>(<span class="c-num">5</span>, <span class="c-string">","</span>);           <span class="c-comment">// Hello, World</span>
+        sb.<span class="c-method">replace</span>(<span class="c-num">7</span>, <span class="c-num">12</span>, <span class="c-string">"Java"</span>);  <span class="c-comment">// Hello, Java</span>
+        sb.<span class="c-method">delete</span>(<span class="c-num">5</span>, <span class="c-num">6</span>);            <span class="c-comment">// Hello Java</span>
+        sb.<span class="c-method">reverse</span>();              <span class="c-comment">// avaJ olleH</span>
+        System.out.<span class="c-method">println</span>(sb);
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Length: "</span> + sb.<span class="c-method">length</span>());
+
+        <span class="c-comment">// StringBuilder — faster, not thread-safe</span>
+        <span class="c-class">StringBuilder</span> sbr = <span class="c-keyword">new</span> <span class="c-class">StringBuilder</span>();
+        <span class="c-keyword">for</span> (<span class="c-type">int</span> i = <span class="c-num">1</span>; i <= <span class="c-num">5</span>; i++) {
+            sbr.<span class="c-method">append</span>(i).<span class="c-method">append</span>(<span class="c-string">"-"</span>);  <span class="c-comment">// method chaining</span>
+        }
+        System.out.<span class="c-method">println</span>(sbr);  <span class="c-comment">// 1-2-3-4-5-</span>
+
+        <span class="c-comment">// Convert back to String</span>
+        <span class="c-type">String</span> result = sbr.<span class="c-method">toString</span>();
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- Creating Threads -->
+            <section class="topic-section hidden" id="threads">
+                <div class="section-header">
+                    <span class="unit-tag u5-tag">Unit V</span>
+                    <h1>Creating Threads</h1>
+                    <p class="subtitle">Thread class vs Runnable interface</p>
+                </div>
+                <div class="theory-block">
+                    <h3>📘 Multithreading & Thread Creation</h3>
+                    <p>A <strong>thread</strong> is a lightweight subprocess. Multithreading allows concurrent execution
+                        for better CPU utilization.</p>
+                    <p>Two ways to create a thread:</p>
+                    <ol>
+                        <li><strong>Extend Thread class</strong> – override <code>run()</code>, then call
+                            <code>start()</code> (which invokes run() in a new thread). Disadvantage: cannot extend
+                            another class.
+                        </li>
+                        <li><strong>Implement Runnable interface</strong> – implement <code>run()</code>, pass object to
+                            <code>Thread</code> constructor. More flexible (can still extend another class).
+                        </li>
+                    </ol>
+                    <p>Never call <code>run()</code> directly – it runs on the current thread, not a new one.</p>
+                </div>
+                <div class="tip-box">
+                    <span class="tip-label">🧵 What is a Thread?</span>
+                    <p>A <strong>thread</strong> is the smallest unit of execution. Multithreading = running multiple
+                        threads simultaneously. Like playing music AND downloading a file at the same time.</p>
+                </div>
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">ThreadDemo.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-comment">// ── Method 1: Extend Thread class ─────────────────────────</span>
+<span class="c-keyword">class</span> <span class="c-class">Music</span> <span class="c-keyword">extends</span> <span class="c-class">Thread</span> {
+    <span class="c-keyword">public void</span> <span class="c-method">run</span>() {  <span class="c-comment">// override run() method</span>
+        <span class="c-keyword">for</span> (<span class="c-type">int</span> i = <span class="c-num">1</span>; i <= <span class="c-num">3</span>; i++) {
+            System.out.<span class="c-method">println</span>(<span class="c-string">"🎵 Playing music..."</span>);
+            <span class="c-keyword">try</span> { <span class="c-class">Thread</span>.<span class="c-method">sleep</span>(<span class="c-num">100</span>); } <span class="c-keyword">catch</span> (<span class="c-class">InterruptedException</span> e) {}
+        }
+    }
+}
+
+<span class="c-comment">// ── Method 2: Implement Runnable interface ─────────────────</span>
+<span class="c-keyword">class</span> <span class="c-class">Download</span> <span class="c-keyword">implements</span> <span class="c-class">Runnable</span> {
+    <span class="c-keyword">public void</span> <span class="c-method">run</span>() {  <span class="c-comment">// implement run() method</span>
+        <span class="c-keyword">for</span> (<span class="c-type">int</span> i = <span class="c-num">1</span>; i <= <span class="c-num">3</span>; i++) {
+            System.out.<span class="c-method">println</span>(<span class="c-string">"📥 Downloading file..."</span>);
+            <span class="c-keyword">try</span> { <span class="c-class">Thread</span>.<span class="c-method">sleep</span>(<span class="c-num">100</span>); } <span class="c-keyword">catch</span> (<span class="c-class">InterruptedException</span> e) {}
+        }
+    }
+}
+
+<span class="c-keyword">public class</span> <span class="c-class">ThreadDemo</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+
+        <span class="c-comment">// Method 1: Thread class</span>
+        <span class="c-class">Music</span> musicThread = <span class="c-keyword">new</span> <span class="c-class">Music</span>();
+        musicThread.<span class="c-method">start</span>();  <span class="c-comment">// calls run() in a new thread</span>
+
+        <span class="c-comment">// Method 2: Runnable (pass to Thread)</span>
+        <span class="c-class">Download</span> dl = <span class="c-keyword">new</span> <span class="c-class">Download</span>();
+        <span class="c-class">Thread</span> downloadThread = <span class="c-keyword">new</span> <span class="c-class">Thread</span>(dl);
+        downloadThread.<span class="c-method">start</span>();
+
+        <span class="c-comment">// Output is RANDOM — both threads run concurrently</span>
+        <span class="c-comment">// sleep() prevents one thread from hogging the CPU</span>
+
+        <span class="c-comment">/*
+         Why Runnable is PREFERRED:
+         - Java doesn't support multiple class inheritance
+         - Using Runnable, your class can still extend another class
+         - Thread class: class Music extends Thread { }  — now Music can't extend anything else
+         - Runnable: class Music implements Runnable { } — Music can extend another class ✓
+        */</span>
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- Thread Lifecycle -->
+            <section class="topic-section hidden" id="thread-lifecycle">
+                <div class="section-header">
+                    <span class="unit-tag u5-tag">Unit V</span>
+                    <h1>Thread Life Cycle</h1>
+                    <p class="subtitle">NEW → RUNNABLE → RUNNING → BLOCKED → DEAD</p>
+                </div>
+                <div class="theory-block">
+                    <h3>📘 Thread States</h3>
+                    <p>A thread can be in one of the following states:</p>
+                    <ul>
+                        <li><strong>NEW</strong> – instance created but <code>start()</code> not yet called.</li>
+                        <li><strong>RUNNABLE</strong> – ready to run, waiting for CPU.</li>
+                        <li><strong>RUNNING</strong> – actually executing.</li>
+                        <li><strong>BLOCKED / WAITING / TIMED_WAITING</strong> – waiting for lock, or sleeping, or
+                            waiting on another thread.</li>
+                        <li><strong>TERMINATED (DEAD)</strong> – run() completed or exception stopped it.</li>
+                    </ul>
+                </div>
+
+                <div class="lifecycle-flow">
+                    <div class="lc-state">
+                        <div class="lc-box">NEW</div>
+                        <div class="lc-desc">Thread created<br><code>new Thread()</code></div>
+                    </div>
+                    <div class="lc-arrow">→</div>
+                    <div class="lc-state">
+                        <div class="lc-box lc-run">RUNNABLE</div>
+                        <div class="lc-desc">Ready to run<br><code>.start()</code></div>
+                    </div>
+                    <div class="lc-arrow">→</div>
+                    <div class="lc-state">
+                        <div class="lc-box lc-active">RUNNING</div>
+                        <div class="lc-desc">CPU executing<br><code>run()</code></div>
+                    </div>
+                    <div class="lc-arrow">→</div>
+                    <div class="lc-state">
+                        <div class="lc-box lc-block">BLOCKED</div>
+                        <div class="lc-desc">Waiting/sleeping<br><code>sleep(), wait()</code></div>
+                    </div>
+                    <div class="lc-arrow">→</div>
+                    <div class="lc-state">
+                        <div class="lc-box lc-dead">DEAD</div>
+                        <div class="lc-desc">run() finished<br>or stopped</div>
+                    </div>
+                </div>
+
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">ThreadLifecycle.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-keyword">class</span> <span class="c-class">MyThread</span> <span class="c-keyword">implements</span> <span class="c-class">Runnable</span> {
+    <span class="c-keyword">public void</span> <span class="c-method">run</span>() {
+        System.out.<span class="c-method">println</span>(<span class="c-string">"State: RUNNING — Thread is executing"</span>);
+        <span class="c-keyword">try</span> {
+            <span class="c-class">Thread</span>.<span class="c-method">sleep</span>(<span class="c-num">500</span>);  <span class="c-comment">// → goes to BLOCKED/WAITING state</span>
+        } <span class="c-keyword">catch</span> (<span class="c-class">InterruptedException</span> e) {
+            System.out.<span class="c-method">println</span>(<span class="c-string">"Thread interrupted!"</span>);
+        }
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Thread resumed, almost DEAD"</span>);
+    }
+}
+
+<span class="c-keyword">public class</span> <span class="c-class">ThreadLifecycle</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) <span class="c-keyword">throws</span> <span class="c-class">InterruptedException</span> {
+
+        <span class="c-class">Thread</span> t = <span class="c-keyword">new</span> <span class="c-class">Thread</span>(<span class="c-keyword">new</span> <span class="c-class">MyThread</span>());
+
+        System.out.<span class="c-method">println</span>(<span class="c-string">"State: NEW    — "</span>  + t.<span class="c-method">getState</span>());   <span class="c-comment">// NEW</span>
+        t.<span class="c-method">start</span>();
+        System.out.<span class="c-method">println</span>(<span class="c-string">"State: START  — "</span> + t.<span class="c-method">getState</span>());   <span class="c-comment">// RUNNABLE</span>
+
+        t.<span class="c-method">join</span>();  <span class="c-comment">// wait for t to finish</span>
+        System.out.<span class="c-method">println</span>(<span class="c-string">"State: DEAD   — "</span>  + t.<span class="c-method">getState</span>());   <span class="c-comment">// TERMINATED</span>
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- Thread Methods & Priority -->
+            <section class="topic-section hidden" id="thread-methods">
+                <div class="section-header">
+                    <span class="unit-tag u5-tag">Unit V</span>
+                    <h1>Thread Methods & Priority</h1>
+                    <p class="subtitle">sleep, join, yield + priority levels 1–10</p>
+                </div>
+                <div class="theory-block">
+                    <h3>📘 Key Thread Methods</h3>
+                    <ul>
+                        <li><strong>start()</strong> – launches new thread.</li>
+                        <li><strong>sleep(ms)</strong> – pauses current thread for given milliseconds (throws
+                            InterruptedException).</li>
+                        <li><strong>join()</strong> – waits for the thread to die.</li>
+                        <li><strong>yield()</strong> – hints scheduler that current thread is willing to give up CPU
+                            (but may not be honored).</li>
+                        <li><strong>isAlive()</strong> – returns true if thread is alive.</li>
+                        <li><strong>getName() / setName()</strong> – get/set thread name.</li>
+                        <li><strong>getPriority() / setPriority(int)</strong> – priority from 1 (MIN_PRIORITY) to 10
+                            (MAX_PRIORITY), default 5.</li>
+                    </ul>
+                    <p>Higher priority threads are more likely to get CPU but it's platform-dependent.</p>
+                </div>
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">ThreadMethods.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-keyword">class</span> <span class="c-class">Worker</span> <span class="c-keyword">extends</span> <span class="c-class">Thread</span> {
+    <span class="c-type">String</span> task;
+    <span class="c-class">Worker</span>(<span class="c-type">String</span> t) { task = t; }
+
+    <span class="c-keyword">public void</span> <span class="c-method">run</span>() {
+        <span class="c-keyword">for</span> (<span class="c-type">int</span> i = <span class="c-num">1</span>; i <= <span class="c-num">3</span>; i++) {
+            System.out.<span class="c-method">println</span>(task + <span class="c-string">": step "</span> + i);
+            <span class="c-class">Thread</span>.<span class="c-method">yield</span>();  <span class="c-comment">// give CPU to other threads</span>
+        }
+    }
+}
+
+<span class="c-keyword">public class</span> <span class="c-class">ThreadMethods</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) <span class="c-keyword">throws</span> <span class="c-class">InterruptedException</span> {
+
+        <span class="c-class">Worker</span> w1 = <span class="c-keyword">new</span> <span class="c-class">Worker</span>(<span class="c-string">"Download"</span>);
+        <span class="c-class">Worker</span> w2 = <span class="c-keyword">new</span> <span class="c-class">Worker</span>(<span class="c-string">"Upload"</span>);
+
+        <span class="c-comment">// Thread Priority (1 = MIN, 5 = NORMAL, 10 = MAX)</span>
+        w1.<span class="c-method">setPriority</span>(<span class="c-class">Thread</span>.MAX_PRIORITY);  <span class="c-comment">// 10</span>
+        w2.<span class="c-method">setPriority</span>(<span class="c-class">Thread</span>.MIN_PRIORITY);  <span class="c-comment">// 1</span>
+
+        System.out.<span class="c-method">println</span>(<span class="c-string">"w1 priority: "</span> + w1.<span class="c-method">getPriority</span>()); <span class="c-comment">// 10</span>
+        System.out.<span class="c-method">println</span>(<span class="c-string">"w2 priority: "</span> + w2.<span class="c-method">getPriority</span>()); <span class="c-comment">// 1</span>
+
+        w1.<span class="c-method">start</span>();
+        w2.<span class="c-method">start</span>();
+
+        <span class="c-comment">// sleep() — pause current thread</span>
+        <span class="c-class">Thread</span>.<span class="c-method">sleep</span>(<span class="c-num">1000</span>);  <span class="c-comment">// main thread sleeps 1 sec</span>
+
+        <span class="c-comment">// join() — wait for another thread to finish</span>
+        w1.<span class="c-method">join</span>();   <span class="c-comment">// main waits for w1 to complete</span>
+        w2.<span class="c-method">join</span>();   <span class="c-comment">// then waits for w2</span>
+
+        System.out.<span class="c-method">println</span>(<span class="c-string">"All done!"</span>);
+
+        <span class="c-comment">/*
+         Thread Methods Summary:
+         sleep(ms)    → pause for milliseconds
+         start()      → begin thread execution
+         run()        → actual task (don't call directly)
+         join()       → wait for thread to finish
+         yield()      → temporarily give up CPU
+         isAlive()    → check if thread is running
+         getName()    → get thread name
+         setName()    → set thread name
+         getPriority()→ get priority
+         setPriority()→ set priority (1-10)
+        */</span>
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- Thread Communication -->
+            <section class="topic-section hidden" id="thread-comm">
+                <div class="section-header">
+                    <span class="unit-tag u5-tag">Unit V</span>
+                    <h1>Thread Communication</h1>
+                    <p class="subtitle">wait(), notify(), notifyAll()</p>
+                </div>
+                <div class="theory-block">
+                    <h3>📘 Inter-Thread Communication</h3>
+                    <p>Used when multiple threads coordinate via a shared resource. Methods belong to
+                        <code>Object</code> class and must be called inside a synchronized context.
+                    </p>
+                    <ul>
+                        <li><strong>wait()</strong> – releases the lock and waits until notified.</li>
+                        <li><strong>notify()</strong> – wakes up one waiting thread (arbitrary choice).</li>
+                        <li><strong>notifyAll()</strong> – wakes up all waiting threads.</li>
+                    </ul>
+                    <p>Typical producer-consumer pattern uses these methods.</p>
+                </div>
+                <div class="tip-box">
+                    <span class="tip-label">🔗 Why Communication?</span>
+                    <p>When threads share a resource, they need to coordinate. Example: Producer creates data, Consumer
+                        uses it. Consumer must <strong>wait</strong> if no data, Producer must <strong>notify</strong>
+                        when data is ready.</p>
+                </div>
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">ThreadCommunication.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-keyword">class</span> <span class="c-class">SharedBox</span> {
+    <span class="c-type">int</span>     item;
+    <span class="c-type">boolean</span> hasItem = <span class="c-keyword">false</span>;
+
+    <span class="c-comment">// Producer puts item</span>
+    <span class="c-keyword">synchronized void</span> <span class="c-method">put</span>(<span class="c-type">int</span> v) <span class="c-keyword">throws</span> <span class="c-class">InterruptedException</span> {
+        <span class="c-keyword">while</span> (hasItem) {
+            <span class="c-method">wait</span>();  <span class="c-comment">// wait if box is full</span>
+        }
+        item    = v;
+        hasItem = <span class="c-keyword">true</span>;
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Produced: "</span> + v);
+        <span class="c-method">notify</span>();  <span class="c-comment">// notify consumer</span>
+    }
+
+    <span class="c-comment">// Consumer gets item</span>
+    <span class="c-keyword">synchronized int</span> <span class="c-method">get</span>() <span class="c-keyword">throws</span> <span class="c-class">InterruptedException</span> {
+        <span class="c-keyword">while</span> (!hasItem) {
+            <span class="c-method">wait</span>();  <span class="c-comment">// wait if box is empty</span>
+        }
+        hasItem = <span class="c-keyword">false</span>;
+        System.out.<span class="c-method">println</span>(<span class="c-string">"Consumed: "</span> + item);
+        <span class="c-method">notify</span>();  <span class="c-comment">// notify producer</span>
+        <span class="c-keyword">return</span> item;
+    }
+}
+
+<span class="c-keyword">public class</span> <span class="c-class">ThreadCommunication</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+        <span class="c-class">SharedBox</span> box = <span class="c-keyword">new</span> <span class="c-class">SharedBox</span>();
+
+        <span class="c-comment">// Producer Thread</span>
+        <span class="c-keyword">new</span> <span class="c-class">Thread</span>(() -> {
+            <span class="c-keyword">for</span> (<span class="c-type">int</span> i = <span class="c-num">1</span>; i <= <span class="c-num">3</span>; i++) {
+                <span class="c-keyword">try</span> { box.<span class="c-method">put</span>(i); } <span class="c-keyword">catch</span> (<span class="c-class">Exception</span> e) {}
+            }
+        }).<span class="c-method">start</span>();
+
+        <span class="c-comment">// Consumer Thread</span>
+        <span class="c-keyword">new</span> <span class="c-class">Thread</span>(() -> {
+            <span class="c-keyword">for</span> (<span class="c-type">int</span> i = <span class="c-num">1</span>; i <= <span class="c-num">3</span>; i++) {
+                <span class="c-keyword">try</span> { box.<span class="c-method">get</span>(); } <span class="c-keyword">catch</span> (<span class="c-class">Exception</span> e) {}
+            }
+        }).<span class="c-method">start</span>();
+
+        <span class="c-comment">/*
+         wait()      → releases lock, waits for notify
+         notify()    → wakes up ONE waiting thread
+         notifyAll() → wakes up ALL waiting threads
+         (must be inside synchronized block)
+        */</span>
+    }
+}</code></pre>
+                </div>
+            </section>
+
+            <!-- JDBC -->
+            <section class="topic-section hidden" id="jdbc">
+                <div class="section-header">
+                    <span class="unit-tag u5-tag">Unit V</span>
+                    <h1>JDBC — Java Database Connectivity</h1>
+                    <p class="subtitle">Connect Java to MySQL database</p>
+                </div>
+
+                <div class="theory-block">
+                    <h3>📘 JDBC (Java Database Connectivity)</h3>
+                    <p>JDBC is an API that allows Java programs to interact with relational databases. Key interfaces:
+                        <code>Driver</code>, <code>Connection</code>, <code>Statement</code>,
+                        <code>PreparedStatement</code>, <code>ResultSet</code>.
+                    </p>
+                    <ol>
+                        <li>Load driver (Class.forName or automatic in JDBC 4+).</li>
+                        <li>Establish connection via <code>DriverManager.getConnection(url, user, pass)</code>.</li>
+                        <li>Create Statement / PreparedStatement.</li>
+                        <li>Execute queries: <code>executeQuery()</code> for SELECT, <code>executeUpdate()</code> for
+                            INSERT/UPDATE/DELETE.</li>
+                        <li>Process ResultSet (iterating with next()).</li>
+                        <li>Close resources (connection, statement, result set).</li>
+                    </ol>
+                    <p>PreparedStatement prevents SQL injection and allows parameterized queries using <code>?</code>
+                        placeholders.</p>
+                </div>
+
+                <div class="info-flow">
+                    <div class="flow-step">
+                        <div class="flow-num">1</div>
+                        <div class="flow-content">
+                            <h4>Java App</h4>
+                        </div>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <div class="flow-num">2</div>
+                        <div class="flow-content">
+                            <h4>JDBC API</h4>
+                        </div>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <div class="flow-num">3</div>
+                        <div class="flow-content">
+                            <h4>JDBC Driver</h4>
+                        </div>
+                    </div>
+                    <div class="flow-arrow">→</div>
+                    <div class="flow-step">
+                        <div class="flow-num">4</div>
+                        <div class="flow-content">
+                            <h4>MySQL DB</h4>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="code-block-wrapper">
+                    <div class="code-header">
+                        <span class="filename">JDBCDemo.java</span>
+                        <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+                    </div>
+                    <pre class="code-block"><code><span class="c-keyword">import</span> java.sql.*;
+
+<span class="c-keyword">public class</span> <span class="c-class">JDBCDemo</span> {
+    <span class="c-keyword">public static void</span> <span class="c-method">main</span>(<span class="c-type">String</span>[] args) {
+
+        <span class="c-comment">// JDBC Connection Details</span>
+        <span class="c-type">String</span> url      = <span class="c-string">"jdbc:mysql://localhost:3306/college"</span>;
+        <span class="c-type">String</span> user     = <span class="c-string">"root"</span>;
+        <span class="c-type">String</span> password = <span class="c-string">"your_password"</span>;
+
+        <span class="c-keyword">try</span> {
+            <span class="c-comment">// Step 1: Load Driver (auto in JDBC 4+)</span>
+            <span class="c-class">Class</span>.<span class="c-method">forName</span>(<span class="c-string">"com.mysql.cj.jdbc.Driver"</span>);
+
+            <span class="c-comment">// Step 2: Establish Connection</span>
+            <span class="c-class">Connection</span> conn = <span class="c-class">DriverManager</span>.<span class="c-method">getConnection</span>(url, user, password);
+            System.out.<span class="c-method">println</span>(<span class="c-string">"✓ Connected to MySQL!"</span>);
+
+            <span class="c-comment">// Step 3a: Statement — basic queries</span>
+            <span class="c-class">Statement</span> stmt = conn.<span class="c-method">createStatement</span>();
+            <span class="c-class">ResultSet</span> rs   = stmt.<span class="c-method">executeQuery</span>(<span class="c-string">"SELECT * FROM students"</span>);
+
+            <span class="c-comment">// Step 4: Process ResultSet</span>
+            <span class="c-keyword">while</span> (rs.<span class="c-method">next</span>()) {
+                System.out.<span class="c-method">println</span>(rs.<span class="c-method">getInt</span>(<span class="c-string">"id"</span>) + <span class="c-string">" | "</span> +
+                                   rs.<span class="c-method">getString</span>(<span class="c-string">"name"</span>) + <span class="c-string">" | "</span> +
+                                   rs.<span class="c-method">getDouble</span>(<span class="c-string">"cgpa"</span>));
+            }
+
+            <span class="c-comment">// Step 3b: PreparedStatement — safe, prevents SQL Injection</span>
+            <span class="c-type">String</span> sql = <span class="c-string">"INSERT INTO students VALUES (?, ?, ?)"</span>;
+            <span class="c-class">PreparedStatement</span> pstmt = conn.<span class="c-method">prepareStatement</span>(sql);
+            pstmt.<span class="c-method">setInt</span>(<span class="c-num">1</span>, <span class="c-num">101</span>);
+            pstmt.<span class="c-method">setString</span>(<span class="c-num">2</span>, <span class="c-string">"Abhishek"</span>);
+            pstmt.<span class="c-method">setDouble</span>(<span class="c-num">3</span>, <span class="c-num">8.5</span>);
+            pstmt.<span class="c-method">executeUpdate</span>();
+            System.out.<span class="c-method">println</span>(<span class="c-string">"✓ Row inserted!"</span>);
+
+            <span class="c-comment">// Step 5: Close</span>
+            rs.<span class="c-method">close</span>();
+            stmt.<span class="c-method">close</span>();
+            conn.<span class="c-method">close</span>();
+
+        } <span class="c-keyword">catch</span> (<span class="c-class">ClassNotFoundException</span> e) {
+            System.out.<span class="c-method">println</span>(<span class="c-string">"Driver not found!"</span>);
+        } <span class="c-keyword">catch</span> (<span class="c-class">SQLException</span> e) {
+            System.out.<span class="c-method">println</span>(<span class="c-string">"DB Error: "</span> + e.<span class="c-method">getMessage</span>());
+        }
+    }
+}
+
+<span class="c-comment">/*
+ JDBC Statement Types:
+ ├── Statement        → simple queries (no params)
+ ├── PreparedStatement→ parameterized (? placeholders), SAFER
+ └── CallableStatement→ stored procedures
+
+ ResultSet Methods:
+ rs.next()         → move to next row
+ rs.getInt("col")  → get int column
+ rs.getString("col")→ get String column
+ rs.getDouble("col")→ get double column
+*/</span></code></pre>
+                </div>
+
+                <div class="tip-box">
+                    <span class="tip-label">⚙️ MySQL Setup Steps</span>
+                    <p>1. Install MySQL server → 2. Add mysql-connector-java.jar to classpath → 3. Create database:
+                        <code>CREATE DATABASE college;</code> → 4. Create table:
+                        <code>CREATE TABLE students (id INT, name VARCHAR(50), cgpa DOUBLE);</code> → 5. Run your Java
+                        program
+                    </p>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Mobile Sidebar Toggle -->
+    <button class="sidebar-toggle" id="sidebarToggle">☰</button>
+
+    <!-- Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
